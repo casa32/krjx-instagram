@@ -1004,5 +1004,22 @@
       "stories/2026-11-28/heart-rope-ring-2.jpg",
       "stories/2026-11-28/heart-rope-ring-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-11-28 22:17",
+    "product_no": 4473,
+    "name": "24K 순금 호랑이 3.75g",
+    "type": "keepsake",
+    "price": 724400,
+    "media_ids": [
+      "17972347238973679",
+      "18144203854615929",
+      "18135727217492984"
+    ],
+    "files": [
+      "stories/2026-11-28/tiger-375-1.jpg",
+      "stories/2026-11-28/tiger-375-2.jpg",
+      "stories/2026-11-28/tiger-375-3.jpg"
+    ]
   }
 ]
