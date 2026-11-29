@@ -1021,5 +1021,22 @@
       "stories/2026-11-28/tiger-375-2.jpg",
       "stories/2026-11-28/tiger-375-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-11-29 10:16",
+    "product_no": 6582,
+    "name": "24K 순금 한국 우표 3.75g 카드",
+    "type": "bar",
+    "price": 726700,
+    "media_ids": [
+      "18458999092135821",
+      "17958899607334779",
+      "17969764748980653"
+    ],
+    "files": [
+      "stories/2026-11-29/korea-stamp-375-1.jpg",
+      "stories/2026-11-29/korea-stamp-375-2.jpg",
+      "stories/2026-11-29/korea-stamp-375-3.jpg"
+    ]
   }
 ]
