@@ -1055,5 +1055,22 @@
       "stories/2026-11-29/manja-pendant-2.jpg",
       "stories/2026-11-29/manja-pendant-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-11-29 16:16",
+    "product_no": 4479,
+    "name": "24K 순금 골프공 홀인원 3.75g",
+    "type": "keepsake",
+    "price": 729000,
+    "media_ids": [
+      "18111580229265166",
+      "18137978074673400",
+      "18136442120504332"
+    ],
+    "files": [
+      "stories/2026-11-29/golfball-375-1.jpg",
+      "stories/2026-11-29/golfball-375-2.jpg",
+      "stories/2026-11-29/golfball-375-3.jpg"
+    ]
   }
 ]
