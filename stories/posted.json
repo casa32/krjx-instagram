@@ -1072,5 +1072,22 @@
       "stories/2026-11-29/golfball-375-2.jpg",
       "stories/2026-11-29/golfball-375-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-11-29 19:17",
+    "product_no": 6709,
+    "name": "24K 순금 행운의 2달러 0.1g 카드",
+    "type": "bar",
+    "price": 42400,
+    "media_ids": [
+      "17900359257414627",
+      "18084977708428426",
+      "18074195351685540"
+    ],
+    "files": [
+      "stories/2026-11-29/twodollar-01-1.jpg",
+      "stories/2026-11-29/twodollar-01-2.jpg",
+      "stories/2026-11-29/twodollar-01-3.jpg"
+    ]
   }
 ]
