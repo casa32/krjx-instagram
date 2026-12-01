@@ -243,5 +243,26 @@
       "#한국귀금속보석거래소"
     ],
     "local_tag": "#종로귀금속"
+  },
+  {
+    "kst": "2026-12-01 19:50",
+    "product_no": 6266,
+    "name": "24K 순금 반지 쁘띠 컷팅 나비 볼 3.75g",
+    "media_id": "17908953612354697",
+    "files": [
+      "feed/2026-12-01-jewelry/01.jpg",
+      "feed/2026-12-01-jewelry/02.jpg",
+      "feed/2026-12-01-jewelry/03.jpg",
+      "feed/2026-12-01-jewelry/04.jpg"
+    ],
+    "hashtags": [
+      "#나비반지",
+      "#순금반지",
+      "#24k주얼리",
+      "#종로3가",
+      "#한국귀금속보석거래소"
+    ],
+    "local_tag": "#종로3가",
+    "caption_format": "v2-meaning-first"
   }
 ]
