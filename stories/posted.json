@@ -1174,5 +1174,22 @@
       "stories/2026-12-01/gold-sheep-2.jpg",
       "stories/2026-12-01/gold-sheep-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-01 19:17",
+    "product_no": 6588,
+    "name": "24K 순금 아기 우표 3.75g 카드",
+    "type": "bar",
+    "price": 716300,
+    "media_ids": [
+      "17924119545240114",
+      "18111736841190404",
+      "17961397044334590"
+    ],
+    "files": [
+      "stories/2026-12-01/baby-stamp-card-1.jpg",
+      "stories/2026-12-01/baby-stamp-card-2.jpg",
+      "stories/2026-12-01/baby-stamp-card-3.jpg"
+    ]
   }
 ]
