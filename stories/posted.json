@@ -1123,5 +1123,22 @@
       "stories/2026-11-30/ox-375-2.jpg",
       "stories/2026-11-30/ox-375-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-01 10:18",
+    "product_no": 6585,
+    "name": "24K 순금 클로버 우표 3.75g 카드",
+    "type": "bar",
+    "price": 722100,
+    "media_ids": [
+      "18117922127144166",
+      "18150680953499089",
+      "18063869510799966"
+    ],
+    "files": [
+      "stories/2026-12-01/clover-stamp-card-1.jpg",
+      "stories/2026-12-01/clover-stamp-card-2.jpg",
+      "stories/2026-12-01/clover-stamp-card-3.jpg"
+    ]
   }
 ]
