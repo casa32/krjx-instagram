@@ -1157,5 +1157,22 @@
       "stories/2026-12-01/butterfly-ball-ring-2.jpg",
       "stories/2026-12-01/butterfly-ball-ring-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-01 16:16",
+    "product_no": 4443,
+    "name": "24K 순금 양 3.75g",
+    "type": "keepsake",
+    "price": 711700,
+    "media_ids": [
+      "18397925863163694",
+      "18078264521780580",
+      "17931906180183908"
+    ],
+    "files": [
+      "stories/2026-12-01/gold-sheep-1.jpg",
+      "stories/2026-12-01/gold-sheep-2.jpg",
+      "stories/2026-12-01/gold-sheep-3.jpg"
+    ]
   }
 ]
