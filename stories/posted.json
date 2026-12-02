@@ -1208,5 +1208,22 @@
       "stories/2026-12-01/cutting-heart-pendant-2.jpg",
       "stories/2026-12-01/cutting-heart-pendant-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-02 10:17",
+    "product_no": 4461,
+    "name": "24K 순금 쥐 3.75g",
+    "type": "keepsake",
+    "price": 702400,
+    "media_ids": [
+      "18083508617725416",
+      "18081314489749214",
+      "17994139038095884"
+    ],
+    "files": [
+      "stories/2026-12-02/gold-mouse-1.jpg",
+      "stories/2026-12-02/gold-mouse-2.jpg",
+      "stories/2026-12-02/gold-mouse-3.jpg"
+    ]
   }
 ]
