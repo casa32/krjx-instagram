@@ -1242,5 +1242,22 @@
       "stories/2026-12-02/carnation-card-2.jpg",
       "stories/2026-12-02/carnation-card-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-02 16:16",
+    "product_no": 6594,
+    "name": "24K 순금 팔찌 더블 클립 라인 3.75g",
+    "type": "jewelry",
+    "price": 887800,
+    "media_ids": [
+      "18144772489627641",
+      "18124987244515741",
+      "18150286927598079"
+    ],
+    "files": [
+      "stories/2026-12-02/double-clip-bracelet-1.jpg",
+      "stories/2026-12-02/double-clip-bracelet-2.jpg",
+      "stories/2026-12-02/double-clip-bracelet-3.jpg"
+    ]
   }
 ]
