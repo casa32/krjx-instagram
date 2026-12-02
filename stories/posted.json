@@ -1276,5 +1276,22 @@
       "stories/2026-12-02/pony-baby-ring-2.jpg",
       "stories/2026-12-02/pony-baby-ring-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-02 22:17",
+    "product_no": 4374,
+    "name": "24K 순금 꽃다발 0.3g 한귀보 미니골드바",
+    "type": "bar",
+    "price": 79300,
+    "media_ids": [
+      "18141287599637562",
+      "18127100828285499",
+      "18136501885668370"
+    ],
+    "files": [
+      "stories/2026-12-02/bouquet-minibar-1.jpg",
+      "stories/2026-12-02/bouquet-minibar-2.jpg",
+      "stories/2026-12-02/bouquet-minibar-3.jpg"
+    ]
   }
 ]
