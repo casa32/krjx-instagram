@@ -1259,5 +1259,22 @@
       "stories/2026-12-02/double-clip-bracelet-2.jpg",
       "stories/2026-12-02/double-clip-bracelet-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-02 19:18",
+    "product_no": 6712,
+    "name": "24K 순금 돌반지 포니 말 3.75g",
+    "type": "keepsake",
+    "price": 718600,
+    "media_ids": [
+      "18665179090015495",
+      "18202370029384913",
+      "17970926262236275"
+    ],
+    "files": [
+      "stories/2026-12-02/pony-baby-ring-1.jpg",
+      "stories/2026-12-02/pony-baby-ring-2.jpg",
+      "stories/2026-12-02/pony-baby-ring-3.jpg"
+    ]
   }
 ]
