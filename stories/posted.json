@@ -1225,5 +1225,22 @@
       "stories/2026-12-02/gold-mouse-2.jpg",
       "stories/2026-12-02/gold-mouse-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-02 13:16",
+    "product_no": 4365,
+    "name": "24K 순금 카네이션 카드 3.75g",
+    "type": "bar",
+    "price": 709400,
+    "media_ids": [
+      "18026601890942189",
+      "18185624572433609",
+      "18364031356216369"
+    ],
+    "files": [
+      "stories/2026-12-02/carnation-card-1.jpg",
+      "stories/2026-12-02/carnation-card-2.jpg",
+      "stories/2026-12-02/carnation-card-3.jpg"
+    ]
   }
 ]
