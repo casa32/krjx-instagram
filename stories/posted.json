@@ -1362,5 +1362,22 @@
       "stories/2026-12-03/back-scratcher-2.jpg",
       "stories/2026-12-03/back-scratcher-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-03 22:19",
+    "product_no": 6593,
+    "name": "24K 순금 데일리 반돈 반지 7종 1.875g",
+    "type": "jewelry",
+    "price": 406000,
+    "media_ids": [
+      "18182705452450591",
+      "18040409678892873",
+      "18117695891164559"
+    ],
+    "files": [
+      "stories/2026-12-03/daily-ring-1.jpg",
+      "stories/2026-12-03/daily-ring-2.jpg",
+      "stories/2026-12-03/daily-ring-3.jpg"
+    ]
   }
 ]
