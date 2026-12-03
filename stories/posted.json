@@ -1310,5 +1310,23 @@
       "stories/2026-12-03/carnation-brooch-2.jpg",
       "stories/2026-12-03/carnation-brooch-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-03 13:19",
+    "product_no": 6599,
+    "name": "24K 순금 목걸이 펀칭 리본 7.5g+18K 잠금장식",
+    "type": "jewelry",
+    "price": 1612200,
+    "media_ids": [
+      "17916852339602840",
+      "18144939553625449",
+      "18119200862332573"
+    ],
+    "files": [
+      "stories/2026-12-03/ribbon-necklace-1.jpg",
+      "stories/2026-12-03/ribbon-necklace-2.jpg",
+      "stories/2026-12-03/ribbon-necklace-3.jpg"
+    ],
+    "note": "1장 첫 시도 'media not found' 오류 후 재시도 게시"
   }
 ]
