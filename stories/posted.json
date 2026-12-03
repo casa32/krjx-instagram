@@ -1293,5 +1293,22 @@
       "stories/2026-12-02/bouquet-minibar-2.jpg",
       "stories/2026-12-02/bouquet-minibar-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-03 10:19",
+    "product_no": 4360,
+    "name": "24K 순금 뱃지 카네이션 브로치 3.75g",
+    "type": "keepsake",
+    "price": 771700,
+    "media_ids": [
+      "18103948910548771",
+      "17969724696255198",
+      "17915213199577564"
+    ],
+    "files": [
+      "stories/2026-12-03/carnation-brooch-1.jpg",
+      "stories/2026-12-03/carnation-brooch-2.jpg",
+      "stories/2026-12-03/carnation-brooch-3.jpg"
+    ]
   }
 ]
