@@ -1328,5 +1328,22 @@
       "stories/2026-12-03/ribbon-necklace-3.jpg"
     ],
     "note": "1장 첫 시도 'media not found' 오류 후 재시도 게시"
+  },
+  {
+    "kst": "2026-12-03 16:19",
+    "product_no": 4383,
+    "name": "24K 순금 케이크 0.2g 한귀보 미니골드바",
+    "type": "bar",
+    "price": 61700,
+    "media_ids": [
+      "18477950248142852",
+      "18233154514333327",
+      "18121324706327521"
+    ],
+    "files": [
+      "stories/2026-12-03/cake-minibar-1.jpg",
+      "stories/2026-12-03/cake-minibar-2.jpg",
+      "stories/2026-12-03/cake-minibar-3.jpg"
+    ]
   }
 ]
