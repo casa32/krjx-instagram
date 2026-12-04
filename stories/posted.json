@@ -1447,5 +1447,22 @@
       "stories/2026-12-04/cubic-bracelet-2.jpg",
       "stories/2026-12-04/cubic-bracelet-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-04 22:20",
+    "product_no": 4590,
+    "name": "24K 순금 돌반지 거북이 컷팅 3.75g",
+    "type": "keepsake",
+    "price": 711700,
+    "media_ids": [
+      "18116617757129557",
+      "18087428891381529",
+      "18138335932666306"
+    ],
+    "files": [
+      "stories/2026-12-04/turtle-babyring-1.jpg",
+      "stories/2026-12-04/turtle-babyring-2.jpg",
+      "stories/2026-12-04/turtle-babyring-3.jpg"
+    ]
   }
 ]
