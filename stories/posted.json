@@ -1396,5 +1396,22 @@
       "stories/2026-12-04/ls-1kg-bar-2.jpg",
       "stories/2026-12-04/ls-1kg-bar-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-04 13:20",
+    "product_no": 6087,
+    "name": "24K 순금 펜던트 망사 팔각별 메달 3.75g",
+    "type": "jewelry",
+    "price": 799100,
+    "media_ids": [
+      "18115699178074854",
+      "18083869139383721",
+      "17922604308544299"
+    ],
+    "files": [
+      "stories/2026-12-04/octagram-pendant-1.jpg",
+      "stories/2026-12-04/octagram-pendant-2.jpg",
+      "stories/2026-12-04/octagram-pendant-3.jpg"
+    ]
   }
 ]
