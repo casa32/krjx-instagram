@@ -1379,5 +1379,22 @@
       "stories/2026-12-03/daily-ring-2.jpg",
       "stories/2026-12-03/daily-ring-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-04 10:20",
+    "product_no": 6423,
+    "name": "[LS-MnM] 24K 포나인 골드바 1000g 1Kg",
+    "type": "bar",
+    "price": 183829900,
+    "media_ids": [
+      "17915128167309648",
+      "18122148776087101",
+      "18194433613415319"
+    ],
+    "files": [
+      "stories/2026-12-04/ls-1kg-bar-1.jpg",
+      "stories/2026-12-04/ls-1kg-bar-2.jpg",
+      "stories/2026-12-04/ls-1kg-bar-3.jpg"
+    ]
   }
 ]
