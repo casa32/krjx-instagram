@@ -1,1468 +1,1485 @@
 [
-  {
-    "kst": "2026-11-16 18:45",
-    "product_no": 5926,
-    "name": "24K 원터치 빛살 컷팅 나비 귀걸이 3.75g",
-    "files": [
-      "stories/2026-11-16/earring-1.jpg",
-      "stories/2026-11-16/earring-2.jpg",
-      "stories/2026-11-16/earring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-16 18:45",
-    "product_no": 6476,
-    "name": "24K 순금 9999 골드바 3.75g",
-    "files": [
-      "stories/2026-11-16/goldbar-1.jpg",
-      "stories/2026-11-16/goldbar-2.jpg",
-      "stories/2026-11-16/goldbar-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-16 19:05",
-    "product_no": 6214,
-    "name": "24K 순금 목걸이 루미나 플라워 3.75g+18K 잠금장식",
-    "price": 927700,
-    "media_ids": [
-      "18132663643773738",
-      "17961453201016204",
-      "18121032595994453",
-      "18145243846619518"
-    ],
-    "files": [
-      "stories/2026-11-16/lumina-necklace-1.jpg",
-      "stories/2026-11-16/lumina-necklace-2.jpg",
-      "stories/2026-11-16/lumina-necklace-3.jpg",
-      "stories/2026-11-16/lumina-necklace-3b.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-16 22:10",
-    "product_no": 4490,
-    "name": "24K 순금 행운의 열쇠 3.75g",
-    "type": "souvenir",
-    "price": 756800,
-    "media_ids": [
-      "17916365724284624",
-      "18361319164222079",
-      "17946520629388234"
-    ],
-    "files": [
-      "stories/2026-11-16/lucky-key-1.jpg",
-      "stories/2026-11-16/lucky-key-2.jpg",
-      "stories/2026-11-16/lucky-key-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-17 01:20",
-    "product_no": 6460,
-    "name": "24K 순금 999.9 십이지신 골드바 3.75g",
-    "type": "goldbar",
-    "price": 743700,
-    "media_ids": [
-      "17913995850483521",
-      "17963106339257109",
-      "18020141591955661"
-    ],
-    "files": [
-      "stories/2026-11-17/zodiac-goldbar-1.jpg",
-      "stories/2026-11-17/zodiac-goldbar-2.jpg",
-      "stories/2026-11-17/zodiac-goldbar-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-17 04:16",
-    "product_no": 6300,
-    "name": "24K 순금 두줄 사각 반지 3.75g",
-    "type": "jewelry",
-    "price": 811000,
-    "media_ids": [
-      "18317947861304765",
-      "18102888041420198"
-    ],
-    "files": [
-      "stories/2026-11-17/square-ring-1.jpg",
-      "stories/2026-11-17/square-ring-2.jpg"
-    ],
-    "note": "3번째 장 미게시 — 사용자가 괜찮다고 함(재게시 안 함)"
-  },
-  {
-    "kst": "2026-11-17 07:20",
-    "product_no": 4437,
-    "name": "24K 순금 거북이 3.75g",
-    "type": "souvenir",
-    "price": 758000,
-    "media_ids": [
-      "18018087857973303",
-      "18455123734135513",
-      "17893946871455383"
-    ],
-    "files": [
-      "stories/2026-11-17/turtle-1.jpg",
-      "stories/2026-11-17/turtle-2.jpg",
-      "stories/2026-11-17/turtle-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-17 10:20",
-    "product_no": 6497,
-    "name": "24K 999.9 주물 골드바 10g (콩알금)",
-    "type": "goldbar",
-    "price": 1939500,
-    "media_ids": [
-      "18049374992684051",
-      "17933870718421266",
-      "18171713836477354"
-    ],
-    "files": [
-      "stories/2026-11-17/cast-gold-10g-1.jpg",
-      "stories/2026-11-17/cast-gold-10g-2.jpg",
-      "stories/2026-11-17/cast-gold-10g-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-17 13:18",
-    "product_no": 5053,
-    "name": "24K 순금 침 귀걸이 장미 1.875g",
-    "type": "jewelry",
-    "price": 441800,
-    "media_ids": [
-      "18116001920591727",
-      "17993376347864600",
-      "18083632139353021"
-    ],
-    "files": [
-      "stories/2026-11-17/rose-earring-1.jpg",
-      "stories/2026-11-17/rose-earring-2.jpg",
-      "stories/2026-11-17/rose-earring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-17 16:18",
-    "product_no": 4381,
-    "name": "24K 순금 럭키 문 코인 0.3g 카드",
-    "type": "keepsake",
-    "price": 79900,
-    "media_ids": [
-      "18103652342645644",
-      "18110081803979594",
-      "18191110183373523"
-    ],
-    "files": [
-      "stories/2026-11-17/lucky-moon-1.jpg",
-      "stories/2026-11-17/lucky-moon-2.jpg",
-      "stories/2026-11-17/lucky-moon-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-17 19:17",
-    "product_no": 6420,
-    "name": "1kg(1000g) 프레스 실버바 999.9 한귀보 포나인 은바",
-    "type": "bar",
-    "price": 2457700,
-    "media_ids": [
-      "17981905170136844",
-      "17916464400286679",
-      "18061418711649603"
-    ],
-    "files": [
-      "stories/2026-11-17/silver-bar-1kg-1.jpg",
-      "stories/2026-11-17/silver-bar-1kg-2.jpg",
-      "stories/2026-11-17/silver-bar-1kg-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-17 22:21",
-    "product_no": 6217,
-    "name": "24K 순금 펜던트 해바라기 메달 3.75g",
-    "type": "jewelry",
-    "price": 832400,
-    "media_ids": [
-      "18348581677255717",
-      "17958234936034351",
-      "17959489263319590"
-    ],
-    "files": [
-      "stories/2026-11-17/sunflower-pendant-1.jpg",
-      "stories/2026-11-17/sunflower-pendant-2.jpg",
-      "stories/2026-11-17/sunflower-pendant-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-18 10:16",
-    "product_no": 4492,
-    "name": "24K 순금 카드 행운의 2달러 3.75g",
-    "type": "keepsake",
-    "price": 759100,
-    "media_ids": [
-      "18154060366548436",
-      "17996995803052479",
-      "17964238170249335"
-    ],
-    "files": [
-      "stories/2026-11-18/lucky-2dollar-1.jpg",
-      "stories/2026-11-18/lucky-2dollar-2.jpg",
-      "stories/2026-11-18/lucky-2dollar-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-18 13:17",
-    "product_no": 6783,
-    "name": "24K 순금 액막이 명태 0.1g 한귀보 미니골드바",
-    "type": "bar",
-    "price": 60900,
-    "media_ids": [
-      "18105264383641813",
-      "18119743106521471",
-      "17955714384344064"
-    ],
-    "files": [
-      "stories/2026-11-18/lucky-pollack-1.jpg",
-      "stories/2026-11-18/lucky-pollack-2.jpg",
-      "stories/2026-11-18/lucky-pollack-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-18 16:17",
-    "product_no": 6304,
-    "name": "24K 순금 팔찌 플라워 볼 물고기 매듭끈 1.875g",
-    "type": "jewelry",
-    "price": 446500,
-    "media_ids": [
-      "18113071654910693",
-      "18130857580887624",
-      "18099492959423640"
-    ],
-    "files": [
-      "stories/2026-11-18/knot-bracelet-1.jpg",
-      "stories/2026-11-18/knot-bracelet-2.jpg",
-      "stories/2026-11-18/knot-bracelet-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-18 19:20",
-    "product_no": 4362,
-    "name": "24K 순금 만수무강 효자손 1.875g",
-    "type": "keepsake",
-    "price": 378400,
-    "media_ids": [
-      "18101890097410225",
-      "18101522561105222",
-      "17931271062186304"
-    ],
-    "files": [
-      "stories/2026-11-18/longevity-scratcher-1.jpg",
-      "stories/2026-11-18/longevity-scratcher-2.jpg",
-      "stories/2026-11-18/longevity-scratcher-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-18 22:25",
-    "product_no": 6871,
-    "name": "24K 순금 행운의 부적 0.1g 카드 미니골드바",
-    "type": "bar",
-    "price": 42800,
-    "media_ids": [
-      "18076968758780449",
-      "18114574154194514",
-      "18133707229828953"
-    ],
-    "files": [
-      "stories/2026-11-18/lucky-charm-card-1.jpg",
-      "stories/2026-11-18/lucky-charm-card-2.jpg",
-      "stories/2026-11-18/lucky-charm-card-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-19 10:20",
-    "product_no": 6220,
-    "name": "24K 순금 목걸이 트리플 링 3.75g+18K 잠금장식",
-    "type": "jewelry",
-    "price": 910000,
-    "media_ids": [
-      "17896969185654092",
-      "18077893592775825",
-      "18122537237057653"
-    ],
-    "files": [
-      "stories/2026-11-19/triple-ring-1.jpg",
-      "stories/2026-11-19/triple-ring-2.jpg",
-      "stories/2026-11-19/triple-ring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-19 13:25",
-    "product_no": 4410,
-    "name": "24K 순금 두꺼비 18.75g",
-    "type": "keepsake",
-    "price": 3617700,
-    "media_ids": [
-      "18120595018955778",
-      "18349035001250019",
-      "18020976296959227"
-    ],
-    "files": [
-      "stories/2026-11-19/golden-toad-1.jpg",
-      "stories/2026-11-19/golden-toad-2.jpg",
-      "stories/2026-11-19/golden-toad-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-19 16:25",
-    "product_no": 6711,
-    "name": "24K 순금 백억 수표 0.1g 카드 미니골드바",
-    "type": "bar",
-    "price": 42600,
-    "media_ids": [
-      "18047471465827952",
-      "18131504725889712",
-      "18417880735094539"
-    ],
-    "files": [
-      "stories/2026-11-19/billion-check-1.jpg",
-      "stories/2026-11-19/billion-check-2.jpg",
-      "stories/2026-11-19/billion-check-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-19 19:25",
-    "product_no": 6235,
-    "name": "24K 순금 반지 슬림 플라워 1.875g",
-    "type": "jewelry",
-    "price": 416800,
-    "media_ids": [
-      "18017405231759068",
-      "18452138557126333",
-      "17913904851309822"
-    ],
-    "files": [
-      "stories/2026-11-19/slim-flower-ring-1.jpg",
-      "stories/2026-11-19/slim-flower-ring-2.jpg",
-      "stories/2026-11-19/slim-flower-ring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-19 22:25",
-    "product_no": 4416,
-    "name": "24K 순금 말 18.75g",
-    "type": "keepsake",
-    "price": 3611900,
-    "media_ids": [
-      "18108374452998419",
-      "18151769335564245",
-      "17917217568509651"
-    ],
-    "files": [
-      "stories/2026-11-19/golden-horse-1.jpg",
-      "stories/2026-11-19/golden-horse-2.jpg",
-      "stories/2026-11-19/golden-horse-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-20 10:25",
-    "product_no": 6583,
-    "name": "24K 순금 한국 우표 1.875g 카드 미니골드바",
-    "type": "bar",
-    "price": 378400,
-    "media_ids": [
-      "18111135430951186",
-      "18114353249183253",
-      "18140630500634744"
-    ],
-    "files": [
-      "stories/2026-11-20/korea-stamp-1.jpg",
-      "stories/2026-11-20/korea-stamp-2.jpg",
-      "stories/2026-11-20/korea-stamp-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-20 13:25",
-    "product_no": 5867,
-    "name": "24K 순금 목걸이 거북이 체인 3.75g+18K 잠금장식",
-    "type": "jewelry",
-    "price": 823800,
-    "media_ids": [
-      "18240845158320934",
-      "18124854782282738",
-      "18180220708446632"
-    ],
-    "files": [
-      "stories/2026-11-20/turtle-necklace-1.jpg",
-      "stories/2026-11-20/turtle-necklace-2.jpg",
-      "stories/2026-11-20/turtle-necklace-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-20 16:20",
-    "product_no": 4404,
-    "name": "24K 순금 돼지 18.75g",
-    "type": "keepsake",
-    "price": 3447700,
-    "media_ids": [
-      "18019418045975268",
-      "18109715515973916",
-      "18081880400406040"
-    ],
-    "files": [
-      "stories/2026-11-20/golden-pig-1.jpg",
-      "stories/2026-11-20/golden-pig-2.jpg",
-      "stories/2026-11-20/golden-pig-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-20 19:00",
-    "product_no": 6581,
-    "name": "24K 순금 아기 금수저 0.5g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 120200,
-    "media_ids": [
-      "18102528089430484",
-      "18176086066487996",
-      "18030362246875547"
-    ],
-    "files": [
-      "stories/2026-11-20/baby-spoon-1.jpg",
-      "stories/2026-11-20/baby-spoon-2.jpg",
-      "stories/2026-11-20/baby-spoon-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-20 22:20",
-    "product_no": 6127,
-    "name": "24K 순금 목걸이 미니 골드바 3.75g+18K 잠금장식",
-    "type": "jewelry",
-    "price": 875900,
-    "media_ids": [
-      "18203691922339029",
-      "18092274356305292",
-      "18036126851887898"
-    ],
-    "files": [
-      "stories/2026-11-20/mini-goldbar-necklace-1.jpg",
-      "stories/2026-11-20/mini-goldbar-necklace-2.jpg",
-      "stories/2026-11-20/mini-goldbar-necklace-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-21 10:20",
-    "product_no": 4481,
-    "name": "24K 순금 카드 행운의 열쇠 1.875g",
-    "type": "keepsake",
-    "price": 368000,
-    "media_ids": [
-      "17957232519324961",
-      "18116986009851504",
-      "18131985616856182"
-    ],
-    "files": [
-      "stories/2026-11-21/luck-key-card-1.jpg",
-      "stories/2026-11-21/luck-key-card-2.jpg",
-      "stories/2026-11-21/luck-key-card-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-21 13:20",
-    "product_no": 6551,
-    "name": "24K 순금 크리스마스 2달러 0.3g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 75800,
-    "media_ids": [
-      "18386431180240245",
-      "18134191726627537",
-      "18141473050734457"
-    ],
-    "files": [
-      "stories/2026-11-21/xmas-2dollar-1.jpg",
-      "stories/2026-11-21/xmas-2dollar-2.jpg",
-      "stories/2026-11-21/xmas-2dollar-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-21 16:20",
-    "product_no": 6128,
-    "name": "24K 순금 펜던트 행운의 잉어 메달 3.75g",
-    "type": "jewelry",
-    "price": 764600,
-    "media_ids": [
-      "17920165938540548",
-      "18137597075508087",
-      "18115765121613851"
-    ],
-    "files": [
-      "stories/2026-11-21/lucky-carp-1.jpg",
-      "stories/2026-11-21/lucky-carp-2.jpg",
-      "stories/2026-11-21/lucky-carp-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-21 19:20",
-    "product_no": 4389,
-    "name": "24K 순금 부엉이 3.75g",
-    "type": "keepsake",
-    "price": 754500,
-    "media_ids": [
-      "18445306225180666",
-      "18498860704129091",
-      "17893049937687040"
-    ],
-    "files": [
-      "stories/2026-11-21/gold-owl-1.jpg",
-      "stories/2026-11-21/gold-owl-2.jpg",
-      "stories/2026-11-21/gold-owl-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-21 22:20",
-    "product_no": 4372,
-    "name": "24K 순금 럭키 세븐 잭팟 0.3g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 75800,
-    "media_ids": [
-      "18112629803338235",
-      "18060495053572092",
-      "18143888758618595"
-    ],
-    "files": [
-      "stories/2026-11-21/lucky-seven-1.jpg",
-      "stories/2026-11-21/lucky-seven-2.jpg",
-      "stories/2026-11-21/lucky-seven-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-22 10:20",
-    "product_no": 6659,
-    "name": "24K 순금 반지 복 두꺼비 3.75g",
-    "type": "jewelry",
-    "price": 764600,
-    "media_ids": [
-      "18109791302211314",
-      "17906560347604649",
-      "17893915983623614"
-    ],
-    "files": [
-      "stories/2026-11-22/toad-ring-1.jpg",
-      "stories/2026-11-22/toad-ring-2.jpg",
-      "stories/2026-11-22/toad-ring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-22 13:20",
-    "product_no": 4467,
-    "name": "24K 순금 토끼 3.75g",
-    "type": "keepsake",
-    "price": 703600,
-    "media_ids": [
-      "18215001352368191",
-      "18137369821748570",
-      "18121021088036866"
-    ],
-    "files": [
-      "stories/2026-11-22/gold-rabbit-1.jpg",
-      "stories/2026-11-22/gold-rabbit-2.jpg",
-      "stories/2026-11-22/gold-rabbit-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-22 16:20",
-    "product_no": 4380,
-    "name": "24K 순금 럭키 클로버 코인 0.3g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 75800,
-    "media_ids": [
-      "18101217311397596",
-      "17971764741079109",
-      "18045261887828672"
-    ],
-    "files": [
-      "stories/2026-11-22/lucky-clover-1.jpg",
-      "stories/2026-11-22/lucky-clover-2.jpg",
-      "stories/2026-11-22/lucky-clover-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-22 19:20",
-    "product_no": 6546,
-    "name": "24K 순금 목걸이 빛살 컷팅 부엉이 3.75g+18K 잠금장식",
-    "type": "jewelry",
-    "price": 878300,
-    "media_ids": [
-      "18441823171181156",
-      "18101650265426689",
-      "17980598457151121"
-    ],
-    "files": [
-      "stories/2026-11-22/owl-necklace-1.jpg",
-      "stories/2026-11-22/owl-necklace-2.jpg",
-      "stories/2026-11-22/owl-necklace-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-24 10:20",
-    "product_no": 4455,
-    "name": "24K 순금 원숭이 3.75g",
-    "type": "keepsake",
-    "price": 719800,
-    "media_ids": [
-      "18122023507768144",
-      "17885996952629622",
-      "18046325648832766"
-    ],
-    "files": [
-      "stories/2026-11-24/gold-monkey-1.jpg",
-      "stories/2026-11-24/gold-monkey-2.jpg",
-      "stories/2026-11-24/gold-monkey-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-24 13:20",
-    "product_no": 4379,
-    "name": "24K 순금 복주머니 코인 0.3g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 77800,
-    "media_ids": [
-      "18607280377071802",
-      "17957136927342812",
-      "17917613619556827"
-    ],
-    "files": [
-      "stories/2026-11-24/lucky-pouch-1.jpg",
-      "stories/2026-11-24/lucky-pouch-2.jpg",
-      "stories/2026-11-24/lucky-pouch-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-24 16:20",
-    "product_no": 6262,
-    "name": "24K 순금 펜던트 플라워 컷팅 거북이 메달 3.75g",
-    "type": "jewelry",
-    "price": 797900,
-    "media_ids": [
-      "18389089852232184",
-      "17964756926996951",
-      "18123985190073042"
-    ],
-    "files": [
-      "stories/2026-11-24/turtle-pendant-1.jpg",
-      "stories/2026-11-24/turtle-pendant-2.jpg",
-      "stories/2026-11-24/turtle-pendant-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-24 19:20",
-    "product_no": 4425,
-    "name": "24K 순금 뱀 3.75g",
-    "type": "keepsake",
-    "price": 722100,
-    "media_ids": [
-      "18652009255059166",
-      "17972295957215993",
-      "18234127369328077"
-    ],
-    "files": [
-      "stories/2026-11-24/gold-snake-1.jpg",
-      "stories/2026-11-24/gold-snake-2.jpg",
-      "stories/2026-11-24/gold-snake-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-24 22:20",
-    "product_no": 4382,
-    "name": "24K 순금 전통 연 0.3g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 77100,
-    "media_ids": [
-      "17923990386242645",
-      "18473156053142104",
-      "18135963106688245"
-    ],
-    "files": [
-      "stories/2026-11-24/flying-kite-1.jpg",
-      "stories/2026-11-24/flying-kite-2.jpg",
-      "stories/2026-11-24/flying-kite-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-25 10:20",
-    "product_no": 4990,
-    "name": "24K 순금 펜던트 통통 당근 토끼 메달 3.75g",
-    "type": "jewelry",
-    "price": 769300,
-    "media_ids": [
-      "18127415638934363",
-      "18117694634611824",
-      "17914919277574514"
-    ],
-    "files": [
-      "stories/2026-11-25/carrot-bunny-1.jpg",
-      "stories/2026-11-25/carrot-bunny-2.jpg",
-      "stories/2026-11-25/carrot-bunny-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-25 13:20",
-    "product_no": 4401,
-    "name": "24K 순금 닭 3.75g",
-    "type": "keepsake",
-    "price": 704800,
-    "media_ids": [
-      "18083461247726884",
-      "18350460706253499",
-      "18168624346486886"
-    ],
-    "files": [
-      "stories/2026-11-25/gold-rooster-1.jpg",
-      "stories/2026-11-25/gold-rooster-2.jpg",
-      "stories/2026-11-25/gold-rooster-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-25 16:20",
-    "product_no": 4375,
-    "name": "24K 순금 장미 코인 0.3g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 75900,
-    "media_ids": [
-      "18091542305292053",
-      "17905146399378265",
-      "18143752414678009"
-    ],
-    "files": [
-      "stories/2026-11-25/love-rose-1.jpg",
-      "stories/2026-11-25/love-rose-2.jpg",
-      "stories/2026-11-25/love-rose-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-25 19:20",
-    "product_no": 6088,
-    "name": "24K 순금 펜던트 뱀 메달 3.75g",
-    "type": "jewelry",
-    "price": 752700,
-    "media_ids": [
-      "17887050624529379",
-      "18134911495687639",
-      "17911821240575789"
-    ],
-    "files": [
-      "stories/2026-11-25/snake-pendant-1.jpg",
-      "stories/2026-11-25/snake-pendant-2.jpg",
-      "stories/2026-11-25/snake-pendant-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-25 22:20",
-    "product_no": 4395,
-    "name": "24K 순금 개 3.75g",
-    "type": "keepsake",
-    "price": 697800,
-    "media_ids": [
-      "18122895017099596",
-      "18127906138720761",
-      "18146665681609958"
-    ],
-    "files": [
-      "stories/2026-11-25/gold-dog-1.jpg",
-      "stories/2026-11-25/gold-dog-2.jpg",
-      "stories/2026-11-25/gold-dog-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-26 10:20",
-    "product_no": 4373,
-    "name": "24K 순금 골프공 코인 0.3g 카드 홀인원 나이스샷 굿샷 한귀보 미니골드바",
-    "type": "bar",
-    "price": 75400,
-    "media_ids": [
-      "17925576432454377",
-      "17915512233481594",
-      "18651345631000872"
-    ],
-    "files": [
-      "stories/2026-11-26/golf-ball-1.jpg",
-      "stories/2026-11-26/golf-ball-2.jpg",
-      "stories/2026-11-26/golf-ball-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-26 13:20",
-    "product_no": 6689,
-    "name": "24K 순금 목걸이 쿠션 다이아 큐빅 3.75g+18K 잠금장식",
-    "type": "jewelry",
-    "price": 890800,
-    "media_ids": [
-      "18040287842896033",
-      "18380859961242018",
-      "18117907703155701"
-    ],
-    "files": [
-      "stories/2026-11-26/cushion-necklace-1.jpg",
-      "stories/2026-11-26/cushion-necklace-2.jpg",
-      "stories/2026-11-26/cushion-necklace-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-26 16:20",
-    "product_no": 4419,
-    "name": "24K 순금 말 3.75g",
-    "type": "keepsake",
-    "price": 714000,
-    "media_ids": [
-      "17891073318485415",
-      "18015728720985968",
-      "18232725109332873"
-    ],
-    "files": [
-      "stories/2026-11-26/horse-375-1.jpg",
-      "stories/2026-11-26/horse-375-2.jpg",
-      "stories/2026-11-26/horse-375-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-26 19:16",
-    "product_no": 4377,
-    "name": "24K 순금 비트코인 0.3g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 76100,
-    "media_ids": [
-      "18084167783737772",
-      "17965378671000209",
-      "17920504740499493"
-    ],
-    "files": [
-      "stories/2026-11-26/bitcoin-card-1.jpg",
-      "stories/2026-11-26/bitcoin-card-2.jpg",
-      "stories/2026-11-26/bitcoin-card-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-26 22:18",
-    "product_no": 6263,
-    "name": "24K 순금 목걸이 쁘띠 컷팅 하트 3.75g+18K 잠금장식",
-    "type": "jewelry",
-    "price": 878700,
-    "media_ids": [
-      "18359335855173121",
-      "17965154856250846",
-      "18654114157005892"
-    ],
-    "files": [
-      "stories/2026-11-26/heart-necklace-1.jpg",
-      "stories/2026-11-26/heart-necklace-2.jpg",
-      "stories/2026-11-26/heart-necklace-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-27 10:20",
-    "product_no": 4407,
-    "name": "24K 순금 돼지 3.75g",
-    "type": "keepsake",
-    "price": 704800,
-    "media_ids": [
-      "17997956610115770",
-      "18652625194013843",
-      "18135425539834826"
-    ],
-    "files": [
-      "stories/2026-11-27/pig-375-1.jpg",
-      "stories/2026-11-27/pig-375-2.jpg",
-      "stories/2026-11-27/pig-375-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-27 13:18",
-    "product_no": 4371,
-    "name": "24K 순금 행운의 2달러 0.3g 카드 한귀보 미니골드바",
-    "type": "bar",
-    "price": 77000,
-    "media_ids": [
-      "17887933242627781",
-      "17900478426411768",
-      "18122072984100034"
-    ],
-    "files": [
-      "stories/2026-11-27/two-dollar-card-1.jpg",
-      "stories/2026-11-27/two-dollar-card-2.jpg",
-      "stories/2026-11-27/two-dollar-card-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-27 16:22",
-    "product_no": 6091,
-    "name": "24K 순금 펜던트 플라워 컷팅 십자가 메달 3.75g",
-    "type": "jewelry",
-    "price": 800300,
-    "media_ids": [
-      "18151150054563906",
-      "18133606549842518",
-      "17995054488117464"
-    ],
-    "files": [
-      "stories/2026-11-27/cross-pendant-1.jpg",
-      "stories/2026-11-27/cross-pendant-2.jpg",
-      "stories/2026-11-27/cross-pendant-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-27 19:20",
-    "product_no": 4413,
-    "name": "24K 순금 두꺼비 3.75g",
-    "type": "keepsake",
-    "price": 722100,
-    "media_ids": [
-      "17928998817440211",
-      "18094487954298467",
-      "18113020357899533"
-    ],
-    "files": [
-      "stories/2026-11-27/toad-375-1.jpg",
-      "stories/2026-11-27/toad-375-2.jpg",
-      "stories/2026-11-27/toad-375-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-27 22:22",
-    "product_no": 4368,
-    "name": "24K 순금 카드 행운의 열쇠 0.5g",
-    "type": "bar",
-    "price": 121500,
-    "media_ids": [
-      "18121146724797361",
-      "17896089177617273",
-      "18360506437267369"
-    ],
-    "files": [
-      "stories/2026-11-27/golden-key-card-1.jpg",
-      "stories/2026-11-27/golden-key-card-2.jpg",
-      "stories/2026-11-27/golden-key-card-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-28 10:22",
-    "product_no": 6261,
-    "name": "24K 순금 반지 빛살 컷팅 클로버 3.75g",
-    "type": "jewelry",
-    "price": 789600,
-    "media_ids": [
-      "17957784600315063",
-      "18088429400329914",
-      "18061613462799030"
-    ],
-    "files": [
-      "stories/2026-11-28/clover-ring-1.jpg",
-      "stories/2026-11-28/clover-ring-2.jpg",
-      "stories/2026-11-28/clover-ring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-28 13:18",
-    "product_no": 4449,
-    "name": "24K 순금 용 3.75g",
-    "type": "keepsake",
-    "price": 724400,
-    "media_ids": [
-      "17918369976513988",
-      "18660019879040736",
-      "18054995342643891"
-    ],
-    "files": [
-      "stories/2026-11-28/dragon-375-1.jpg",
-      "stories/2026-11-28/dragon-375-2.jpg",
-      "stories/2026-11-28/dragon-375-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-28 16:16",
-    "product_no": 4370,
-    "name": "24K 순금 백억 수표 0.3g 카드",
-    "type": "bar",
-    "price": 77300,
-    "media_ids": [
-      "18024167690959814",
-      "18135466399815316",
-      "18421709494085801"
-    ],
-    "files": [
-      "stories/2026-11-28/billion-card-03-1.jpg",
-      "stories/2026-11-28/billion-card-03-2.jpg",
-      "stories/2026-11-28/billion-card-03-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-28 19:16",
-    "product_no": 6264,
-    "name": "24K 순금 쁘띠 컷팅 하트 로프 반지 3.75g",
-    "type": "jewelry",
-    "price": 787200,
-    "media_ids": [
-      "18004144178810653",
-      "18119045252128387",
-      "18418068457088587"
-    ],
-    "files": [
-      "stories/2026-11-28/heart-rope-ring-1.jpg",
-      "stories/2026-11-28/heart-rope-ring-2.jpg",
-      "stories/2026-11-28/heart-rope-ring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-28 22:17",
-    "product_no": 4473,
-    "name": "24K 순금 호랑이 3.75g",
-    "type": "keepsake",
-    "price": 724400,
-    "media_ids": [
-      "17972347238973679",
-      "18144203854615929",
-      "18135727217492984"
-    ],
-    "files": [
-      "stories/2026-11-28/tiger-375-1.jpg",
-      "stories/2026-11-28/tiger-375-2.jpg",
-      "stories/2026-11-28/tiger-375-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-29 10:16",
-    "product_no": 6582,
-    "name": "24K 순금 한국 우표 3.75g 카드",
-    "type": "bar",
-    "price": 726700,
-    "media_ids": [
-      "18458999092135821",
-      "17958899607334779",
-      "17969764748980653"
-    ],
-    "files": [
-      "stories/2026-11-29/korea-stamp-375-1.jpg",
-      "stories/2026-11-29/korea-stamp-375-2.jpg",
-      "stories/2026-11-29/korea-stamp-375-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-29 13:17",
-    "product_no": 6090,
-    "name": "24K 순금 플라워 컷팅 만자 펜던트 3.75g",
-    "type": "jewelry",
-    "price": 800300,
-    "media_ids": [
-      "18124912355067717",
-      "18151824199599972",
-      "17905853337374435"
-    ],
-    "files": [
-      "stories/2026-11-29/manja-pendant-1.jpg",
-      "stories/2026-11-29/manja-pendant-2.jpg",
-      "stories/2026-11-29/manja-pendant-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-29 16:16",
-    "product_no": 4479,
-    "name": "24K 순금 골프공 홀인원 3.75g",
-    "type": "keepsake",
-    "price": 729000,
-    "media_ids": [
-      "18111580229265166",
-      "18137978074673400",
-      "18136442120504332"
-    ],
-    "files": [
-      "stories/2026-11-29/golfball-375-1.jpg",
-      "stories/2026-11-29/golfball-375-2.jpg",
-      "stories/2026-11-29/golfball-375-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-29 19:17",
-    "product_no": 6709,
-    "name": "24K 순금 행운의 2달러 0.1g 카드",
-    "type": "bar",
-    "price": 42400,
-    "media_ids": [
-      "17900359257414627",
-      "18084977708428426",
-      "18074195351685540"
-    ],
-    "files": [
-      "stories/2026-11-29/twodollar-01-1.jpg",
-      "stories/2026-11-29/twodollar-01-2.jpg",
-      "stories/2026-11-29/twodollar-01-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-29 22:17",
-    "product_no": 6267,
-    "name": "24K 순금 로프 링 체인 팔찌 3.75g",
-    "type": "jewelry",
-    "price": 886700,
-    "media_ids": [
-      "18052384124838545",
-      "17877613317649852",
-      "17960933769290776"
-    ],
-    "files": [
-      "stories/2026-11-29/rope-ring-bracelet-1.jpg",
-      "stories/2026-11-29/rope-ring-bracelet-2.jpg",
-      "stories/2026-11-29/rope-ring-bracelet-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-11-30 10:17",
-    "product_no": 4431,
-    "name": "24K 순금 소 3.75g",
-    "type": "keepsake",
-    "price": 723300,
-    "media_ids": [
-      "17867338770694333",
-      "17929002498442715",
-      "18091991600708074"
-    ],
-    "files": [
-      "stories/2026-11-30/ox-375-1.jpg",
-      "stories/2026-11-30/ox-375-2.jpg",
-      "stories/2026-11-30/ox-375-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-01 10:18",
-    "product_no": 6585,
-    "name": "24K 순금 클로버 우표 3.75g 카드",
-    "type": "bar",
-    "price": 722100,
-    "media_ids": [
-      "18117922127144166",
-      "18150680953499089",
-      "18063869510799966"
-    ],
-    "files": [
-      "stories/2026-12-01/clover-stamp-card-1.jpg",
-      "stories/2026-12-01/clover-stamp-card-2.jpg",
-      "stories/2026-12-01/clover-stamp-card-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-01 13:16",
-    "product_no": 6266,
-    "name": "24K 순금 반지 쁘띠 컷팅 나비 볼 3.75g",
-    "type": "jewelry",
-    "price": 770500,
-    "media_ids": [
-      "18031557947696252",
-      "17994853055859764",
-      "18173062108484006"
-    ],
-    "files": [
-      "stories/2026-12-01/butterfly-ball-ring-1.jpg",
-      "stories/2026-12-01/butterfly-ball-ring-2.jpg",
-      "stories/2026-12-01/butterfly-ball-ring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-01 16:16",
-    "product_no": 4443,
-    "name": "24K 순금 양 3.75g",
-    "type": "keepsake",
-    "price": 711700,
-    "media_ids": [
-      "18397925863163694",
-      "18078264521780580",
-      "17931906180183908"
-    ],
-    "files": [
-      "stories/2026-12-01/gold-sheep-1.jpg",
-      "stories/2026-12-01/gold-sheep-2.jpg",
-      "stories/2026-12-01/gold-sheep-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-01 19:17",
-    "product_no": 6588,
-    "name": "24K 순금 아기 우표 3.75g 카드",
-    "type": "bar",
-    "price": 716300,
-    "media_ids": [
-      "17924119545240114",
-      "18111736841190404",
-      "17961397044334590"
-    ],
-    "files": [
-      "stories/2026-12-01/baby-stamp-card-1.jpg",
-      "stories/2026-12-01/baby-stamp-card-2.jpg",
-      "stories/2026-12-01/baby-stamp-card-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-01 22:19",
-    "product_no": 6092,
-    "name": "24K 순금 펜던트 컷팅 하트 메달 3.75g",
-    "type": "jewelry",
-    "price": 789600,
-    "media_ids": [
-      "18124344040998818",
-      "18101037353114775",
-      "18119854742594459"
-    ],
-    "files": [
-      "stories/2026-12-01/cutting-heart-pendant-1.jpg",
-      "stories/2026-12-01/cutting-heart-pendant-2.jpg",
-      "stories/2026-12-01/cutting-heart-pendant-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-02 10:17",
-    "product_no": 4461,
-    "name": "24K 순금 쥐 3.75g",
-    "type": "keepsake",
-    "price": 702400,
-    "media_ids": [
-      "18083508617725416",
-      "18081314489749214",
-      "17994139038095884"
-    ],
-    "files": [
-      "stories/2026-12-02/gold-mouse-1.jpg",
-      "stories/2026-12-02/gold-mouse-2.jpg",
-      "stories/2026-12-02/gold-mouse-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-02 13:16",
-    "product_no": 4365,
-    "name": "24K 순금 카네이션 카드 3.75g",
-    "type": "bar",
-    "price": 709400,
-    "media_ids": [
-      "18026601890942189",
-      "18185624572433609",
-      "18364031356216369"
-    ],
-    "files": [
-      "stories/2026-12-02/carnation-card-1.jpg",
-      "stories/2026-12-02/carnation-card-2.jpg",
-      "stories/2026-12-02/carnation-card-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-02 16:16",
-    "product_no": 6594,
-    "name": "24K 순금 팔찌 더블 클립 라인 3.75g",
-    "type": "jewelry",
-    "price": 887800,
-    "media_ids": [
-      "18144772489627641",
-      "18124987244515741",
-      "18150286927598079"
-    ],
-    "files": [
-      "stories/2026-12-02/double-clip-bracelet-1.jpg",
-      "stories/2026-12-02/double-clip-bracelet-2.jpg",
-      "stories/2026-12-02/double-clip-bracelet-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-02 19:18",
-    "product_no": 6712,
-    "name": "24K 순금 돌반지 포니 말 3.75g",
-    "type": "keepsake",
-    "price": 718600,
-    "media_ids": [
-      "18665179090015495",
-      "18202370029384913",
-      "17970926262236275"
-    ],
-    "files": [
-      "stories/2026-12-02/pony-baby-ring-1.jpg",
-      "stories/2026-12-02/pony-baby-ring-2.jpg",
-      "stories/2026-12-02/pony-baby-ring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-02 22:17",
-    "product_no": 4374,
-    "name": "24K 순금 꽃다발 0.3g 한귀보 미니골드바",
-    "type": "bar",
-    "price": 79300,
-    "media_ids": [
-      "18141287599637562",
-      "18127100828285499",
-      "18136501885668370"
-    ],
-    "files": [
-      "stories/2026-12-02/bouquet-minibar-1.jpg",
-      "stories/2026-12-02/bouquet-minibar-2.jpg",
-      "stories/2026-12-02/bouquet-minibar-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-03 10:19",
-    "product_no": 4360,
-    "name": "24K 순금 뱃지 카네이션 브로치 3.75g",
-    "type": "keepsake",
-    "price": 771700,
-    "media_ids": [
-      "18103948910548771",
-      "17969724696255198",
-      "17915213199577564"
-    ],
-    "files": [
-      "stories/2026-12-03/carnation-brooch-1.jpg",
-      "stories/2026-12-03/carnation-brooch-2.jpg",
-      "stories/2026-12-03/carnation-brooch-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-03 13:19",
-    "product_no": 6599,
-    "name": "24K 순금 목걸이 펀칭 리본 7.5g+18K 잠금장식",
-    "type": "jewelry",
-    "price": 1612200,
-    "media_ids": [
-      "17916852339602840",
-      "18144939553625449",
-      "18119200862332573"
-    ],
-    "files": [
-      "stories/2026-12-03/ribbon-necklace-1.jpg",
-      "stories/2026-12-03/ribbon-necklace-2.jpg",
-      "stories/2026-12-03/ribbon-necklace-3.jpg"
-    ],
-    "note": "1장 첫 시도 'media not found' 오류 후 재시도 게시"
-  },
-  {
-    "kst": "2026-12-03 16:19",
-    "product_no": 4383,
-    "name": "24K 순금 케이크 0.2g 한귀보 미니골드바",
-    "type": "bar",
-    "price": 61700,
-    "media_ids": [
-      "18477950248142852",
-      "18233154514333327",
-      "18121324706327521"
-    ],
-    "files": [
-      "stories/2026-12-03/cake-minibar-1.jpg",
-      "stories/2026-12-03/cake-minibar-2.jpg",
-      "stories/2026-12-03/cake-minibar-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-03 19:19",
-    "product_no": 4361,
-    "name": "24K 순금 만수무강 효자손 3.75g",
-    "type": "keepsake",
-    "price": 714000,
-    "media_ids": [
-      "18444762598198082",
-      "18142563046639928",
-      "17948555544370171"
-    ],
-    "files": [
-      "stories/2026-12-03/back-scratcher-1.jpg",
-      "stories/2026-12-03/back-scratcher-2.jpg",
-      "stories/2026-12-03/back-scratcher-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-03 22:19",
-    "product_no": 6593,
-    "name": "24K 순금 데일리 반돈 반지 7종 1.875g",
-    "type": "jewelry",
-    "price": 406000,
-    "media_ids": [
-      "18182705452450591",
-      "18040409678892873",
-      "18117695891164559"
-    ],
-    "files": [
-      "stories/2026-12-03/daily-ring-1.jpg",
-      "stories/2026-12-03/daily-ring-2.jpg",
-      "stories/2026-12-03/daily-ring-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-04 10:20",
-    "product_no": 6423,
-    "name": "[LS-MnM] 24K 포나인 골드바 1000g 1Kg",
-    "type": "bar",
-    "price": 183829900,
-    "media_ids": [
-      "17915128167309648",
-      "18122148776087101",
-      "18194433613415319"
-    ],
-    "files": [
-      "stories/2026-12-04/ls-1kg-bar-1.jpg",
-      "stories/2026-12-04/ls-1kg-bar-2.jpg",
-      "stories/2026-12-04/ls-1kg-bar-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-04 13:20",
-    "product_no": 6087,
-    "name": "24K 순금 펜던트 망사 팔각별 메달 3.75g",
-    "type": "jewelry",
-    "price": 799100,
-    "media_ids": [
-      "18115699178074854",
-      "18083869139383721",
-      "17922604308544299"
-    ],
-    "files": [
-      "stories/2026-12-04/octagram-pendant-1.jpg",
-      "stories/2026-12-04/octagram-pendant-2.jpg",
-      "stories/2026-12-04/octagram-pendant-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-04 16:20",
-    "product_no": 6708,
-    "name": "24K 순금 아크릴 액자 꽃다발 0.3g (감사와 사랑)",
-    "type": "keepsake",
-    "price": 120500,
-    "media_ids": [
-      "17867373312696361",
-      "18069946925649135",
-      "17978892305943160"
-    ],
-    "files": [
-      "stories/2026-12-04/bouquet-frame-1.jpg",
-      "stories/2026-12-04/bouquet-frame-2.jpg",
-      "stories/2026-12-04/bouquet-frame-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-04 19:20",
-    "product_no": 6705,
-    "name": "24K 순금 팔찌 쿠션 다이아 큐빅 3.75g+18K 잠금장식",
-    "type": "jewelry",
-    "price": 896200,
-    "media_ids": [
-      "18652386760025747",
-      "18023247197991345",
-      "18116887313462533"
-    ],
-    "files": [
-      "stories/2026-12-04/cubic-bracelet-1.jpg",
-      "stories/2026-12-04/cubic-bracelet-2.jpg",
-      "stories/2026-12-04/cubic-bracelet-3.jpg"
-    ]
-  },
-  {
-    "kst": "2026-12-04 22:20",
-    "product_no": 4590,
-    "name": "24K 순금 돌반지 거북이 컷팅 3.75g",
-    "type": "keepsake",
-    "price": 711700,
-    "media_ids": [
-      "18116617757129557",
-      "18087428891381529",
-      "18138335932666306"
-    ],
-    "files": [
-      "stories/2026-12-04/turtle-babyring-1.jpg",
-      "stories/2026-12-04/turtle-babyring-2.jpg",
-      "stories/2026-12-04/turtle-babyring-3.jpg"
-    ]
-  }
+ {
+  "kst": "2026-11-16 18:45",
+  "product_no": 5926,
+  "name": "24K 원터치 빛살 컷팅 나비 귀걸이 3.75g",
+  "files": [
+   "stories/2026-11-16/earring-1.jpg",
+   "stories/2026-11-16/earring-2.jpg",
+   "stories/2026-11-16/earring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-16 18:45",
+  "product_no": 6476,
+  "name": "24K 순금 9999 골드바 3.75g",
+  "files": [
+   "stories/2026-11-16/goldbar-1.jpg",
+   "stories/2026-11-16/goldbar-2.jpg",
+   "stories/2026-11-16/goldbar-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-16 19:05",
+  "product_no": 6214,
+  "name": "24K 순금 목걸이 루미나 플라워 3.75g+18K 잠금장식",
+  "price": 927700,
+  "media_ids": [
+   "18132663643773738",
+   "17961453201016204",
+   "18121032595994453",
+   "18145243846619518"
+  ],
+  "files": [
+   "stories/2026-11-16/lumina-necklace-1.jpg",
+   "stories/2026-11-16/lumina-necklace-2.jpg",
+   "stories/2026-11-16/lumina-necklace-3.jpg",
+   "stories/2026-11-16/lumina-necklace-3b.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-16 22:10",
+  "product_no": 4490,
+  "name": "24K 순금 행운의 열쇠 3.75g",
+  "type": "souvenir",
+  "price": 756800,
+  "media_ids": [
+   "17916365724284624",
+   "18361319164222079",
+   "17946520629388234"
+  ],
+  "files": [
+   "stories/2026-11-16/lucky-key-1.jpg",
+   "stories/2026-11-16/lucky-key-2.jpg",
+   "stories/2026-11-16/lucky-key-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-17 01:20",
+  "product_no": 6460,
+  "name": "24K 순금 999.9 십이지신 골드바 3.75g",
+  "type": "goldbar",
+  "price": 743700,
+  "media_ids": [
+   "17913995850483521",
+   "17963106339257109",
+   "18020141591955661"
+  ],
+  "files": [
+   "stories/2026-11-17/zodiac-goldbar-1.jpg",
+   "stories/2026-11-17/zodiac-goldbar-2.jpg",
+   "stories/2026-11-17/zodiac-goldbar-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-17 04:16",
+  "product_no": 6300,
+  "name": "24K 순금 두줄 사각 반지 3.75g",
+  "type": "jewelry",
+  "price": 811000,
+  "media_ids": [
+   "18317947861304765",
+   "18102888041420198"
+  ],
+  "files": [
+   "stories/2026-11-17/square-ring-1.jpg",
+   "stories/2026-11-17/square-ring-2.jpg"
+  ],
+  "note": "3번째 장 미게시 — 사용자가 괜찮다고 함(재게시 안 함)"
+ },
+ {
+  "kst": "2026-11-17 07:20",
+  "product_no": 4437,
+  "name": "24K 순금 거북이 3.75g",
+  "type": "souvenir",
+  "price": 758000,
+  "media_ids": [
+   "18018087857973303",
+   "18455123734135513",
+   "17893946871455383"
+  ],
+  "files": [
+   "stories/2026-11-17/turtle-1.jpg",
+   "stories/2026-11-17/turtle-2.jpg",
+   "stories/2026-11-17/turtle-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-17 10:20",
+  "product_no": 6497,
+  "name": "24K 999.9 주물 골드바 10g (콩알금)",
+  "type": "goldbar",
+  "price": 1939500,
+  "media_ids": [
+   "18049374992684051",
+   "17933870718421266",
+   "18171713836477354"
+  ],
+  "files": [
+   "stories/2026-11-17/cast-gold-10g-1.jpg",
+   "stories/2026-11-17/cast-gold-10g-2.jpg",
+   "stories/2026-11-17/cast-gold-10g-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-17 13:18",
+  "product_no": 5053,
+  "name": "24K 순금 침 귀걸이 장미 1.875g",
+  "type": "jewelry",
+  "price": 441800,
+  "media_ids": [
+   "18116001920591727",
+   "17993376347864600",
+   "18083632139353021"
+  ],
+  "files": [
+   "stories/2026-11-17/rose-earring-1.jpg",
+   "stories/2026-11-17/rose-earring-2.jpg",
+   "stories/2026-11-17/rose-earring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-17 16:18",
+  "product_no": 4381,
+  "name": "24K 순금 럭키 문 코인 0.3g 카드",
+  "type": "keepsake",
+  "price": 79900,
+  "media_ids": [
+   "18103652342645644",
+   "18110081803979594",
+   "18191110183373523"
+  ],
+  "files": [
+   "stories/2026-11-17/lucky-moon-1.jpg",
+   "stories/2026-11-17/lucky-moon-2.jpg",
+   "stories/2026-11-17/lucky-moon-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-17 19:17",
+  "product_no": 6420,
+  "name": "1kg(1000g) 프레스 실버바 999.9 한귀보 포나인 은바",
+  "type": "bar",
+  "price": 2457700,
+  "media_ids": [
+   "17981905170136844",
+   "17916464400286679",
+   "18061418711649603"
+  ],
+  "files": [
+   "stories/2026-11-17/silver-bar-1kg-1.jpg",
+   "stories/2026-11-17/silver-bar-1kg-2.jpg",
+   "stories/2026-11-17/silver-bar-1kg-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-17 22:21",
+  "product_no": 6217,
+  "name": "24K 순금 펜던트 해바라기 메달 3.75g",
+  "type": "jewelry",
+  "price": 832400,
+  "media_ids": [
+   "18348581677255717",
+   "17958234936034351",
+   "17959489263319590"
+  ],
+  "files": [
+   "stories/2026-11-17/sunflower-pendant-1.jpg",
+   "stories/2026-11-17/sunflower-pendant-2.jpg",
+   "stories/2026-11-17/sunflower-pendant-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-18 10:16",
+  "product_no": 4492,
+  "name": "24K 순금 카드 행운의 2달러 3.75g",
+  "type": "keepsake",
+  "price": 759100,
+  "media_ids": [
+   "18154060366548436",
+   "17996995803052479",
+   "17964238170249335"
+  ],
+  "files": [
+   "stories/2026-11-18/lucky-2dollar-1.jpg",
+   "stories/2026-11-18/lucky-2dollar-2.jpg",
+   "stories/2026-11-18/lucky-2dollar-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-18 13:17",
+  "product_no": 6783,
+  "name": "24K 순금 액막이 명태 0.1g 한귀보 미니골드바",
+  "type": "bar",
+  "price": 60900,
+  "media_ids": [
+   "18105264383641813",
+   "18119743106521471",
+   "17955714384344064"
+  ],
+  "files": [
+   "stories/2026-11-18/lucky-pollack-1.jpg",
+   "stories/2026-11-18/lucky-pollack-2.jpg",
+   "stories/2026-11-18/lucky-pollack-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-18 16:17",
+  "product_no": 6304,
+  "name": "24K 순금 팔찌 플라워 볼 물고기 매듭끈 1.875g",
+  "type": "jewelry",
+  "price": 446500,
+  "media_ids": [
+   "18113071654910693",
+   "18130857580887624",
+   "18099492959423640"
+  ],
+  "files": [
+   "stories/2026-11-18/knot-bracelet-1.jpg",
+   "stories/2026-11-18/knot-bracelet-2.jpg",
+   "stories/2026-11-18/knot-bracelet-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-18 19:20",
+  "product_no": 4362,
+  "name": "24K 순금 만수무강 효자손 1.875g",
+  "type": "keepsake",
+  "price": 378400,
+  "media_ids": [
+   "18101890097410225",
+   "18101522561105222",
+   "17931271062186304"
+  ],
+  "files": [
+   "stories/2026-11-18/longevity-scratcher-1.jpg",
+   "stories/2026-11-18/longevity-scratcher-2.jpg",
+   "stories/2026-11-18/longevity-scratcher-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-18 22:25",
+  "product_no": 6871,
+  "name": "24K 순금 행운의 부적 0.1g 카드 미니골드바",
+  "type": "bar",
+  "price": 42800,
+  "media_ids": [
+   "18076968758780449",
+   "18114574154194514",
+   "18133707229828953"
+  ],
+  "files": [
+   "stories/2026-11-18/lucky-charm-card-1.jpg",
+   "stories/2026-11-18/lucky-charm-card-2.jpg",
+   "stories/2026-11-18/lucky-charm-card-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-19 10:20",
+  "product_no": 6220,
+  "name": "24K 순금 목걸이 트리플 링 3.75g+18K 잠금장식",
+  "type": "jewelry",
+  "price": 910000,
+  "media_ids": [
+   "17896969185654092",
+   "18077893592775825",
+   "18122537237057653"
+  ],
+  "files": [
+   "stories/2026-11-19/triple-ring-1.jpg",
+   "stories/2026-11-19/triple-ring-2.jpg",
+   "stories/2026-11-19/triple-ring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-19 13:25",
+  "product_no": 4410,
+  "name": "24K 순금 두꺼비 18.75g",
+  "type": "keepsake",
+  "price": 3617700,
+  "media_ids": [
+   "18120595018955778",
+   "18349035001250019",
+   "18020976296959227"
+  ],
+  "files": [
+   "stories/2026-11-19/golden-toad-1.jpg",
+   "stories/2026-11-19/golden-toad-2.jpg",
+   "stories/2026-11-19/golden-toad-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-19 16:25",
+  "product_no": 6711,
+  "name": "24K 순금 백억 수표 0.1g 카드 미니골드바",
+  "type": "bar",
+  "price": 42600,
+  "media_ids": [
+   "18047471465827952",
+   "18131504725889712",
+   "18417880735094539"
+  ],
+  "files": [
+   "stories/2026-11-19/billion-check-1.jpg",
+   "stories/2026-11-19/billion-check-2.jpg",
+   "stories/2026-11-19/billion-check-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-19 19:25",
+  "product_no": 6235,
+  "name": "24K 순금 반지 슬림 플라워 1.875g",
+  "type": "jewelry",
+  "price": 416800,
+  "media_ids": [
+   "18017405231759068",
+   "18452138557126333",
+   "17913904851309822"
+  ],
+  "files": [
+   "stories/2026-11-19/slim-flower-ring-1.jpg",
+   "stories/2026-11-19/slim-flower-ring-2.jpg",
+   "stories/2026-11-19/slim-flower-ring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-19 22:25",
+  "product_no": 4416,
+  "name": "24K 순금 말 18.75g",
+  "type": "keepsake",
+  "price": 3611900,
+  "media_ids": [
+   "18108374452998419",
+   "18151769335564245",
+   "17917217568509651"
+  ],
+  "files": [
+   "stories/2026-11-19/golden-horse-1.jpg",
+   "stories/2026-11-19/golden-horse-2.jpg",
+   "stories/2026-11-19/golden-horse-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-20 10:25",
+  "product_no": 6583,
+  "name": "24K 순금 한국 우표 1.875g 카드 미니골드바",
+  "type": "bar",
+  "price": 378400,
+  "media_ids": [
+   "18111135430951186",
+   "18114353249183253",
+   "18140630500634744"
+  ],
+  "files": [
+   "stories/2026-11-20/korea-stamp-1.jpg",
+   "stories/2026-11-20/korea-stamp-2.jpg",
+   "stories/2026-11-20/korea-stamp-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-20 13:25",
+  "product_no": 5867,
+  "name": "24K 순금 목걸이 거북이 체인 3.75g+18K 잠금장식",
+  "type": "jewelry",
+  "price": 823800,
+  "media_ids": [
+   "18240845158320934",
+   "18124854782282738",
+   "18180220708446632"
+  ],
+  "files": [
+   "stories/2026-11-20/turtle-necklace-1.jpg",
+   "stories/2026-11-20/turtle-necklace-2.jpg",
+   "stories/2026-11-20/turtle-necklace-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-20 16:20",
+  "product_no": 4404,
+  "name": "24K 순금 돼지 18.75g",
+  "type": "keepsake",
+  "price": 3447700,
+  "media_ids": [
+   "18019418045975268",
+   "18109715515973916",
+   "18081880400406040"
+  ],
+  "files": [
+   "stories/2026-11-20/golden-pig-1.jpg",
+   "stories/2026-11-20/golden-pig-2.jpg",
+   "stories/2026-11-20/golden-pig-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-20 19:00",
+  "product_no": 6581,
+  "name": "24K 순금 아기 금수저 0.5g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 120200,
+  "media_ids": [
+   "18102528089430484",
+   "18176086066487996",
+   "18030362246875547"
+  ],
+  "files": [
+   "stories/2026-11-20/baby-spoon-1.jpg",
+   "stories/2026-11-20/baby-spoon-2.jpg",
+   "stories/2026-11-20/baby-spoon-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-20 22:20",
+  "product_no": 6127,
+  "name": "24K 순금 목걸이 미니 골드바 3.75g+18K 잠금장식",
+  "type": "jewelry",
+  "price": 875900,
+  "media_ids": [
+   "18203691922339029",
+   "18092274356305292",
+   "18036126851887898"
+  ],
+  "files": [
+   "stories/2026-11-20/mini-goldbar-necklace-1.jpg",
+   "stories/2026-11-20/mini-goldbar-necklace-2.jpg",
+   "stories/2026-11-20/mini-goldbar-necklace-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-21 10:20",
+  "product_no": 4481,
+  "name": "24K 순금 카드 행운의 열쇠 1.875g",
+  "type": "keepsake",
+  "price": 368000,
+  "media_ids": [
+   "17957232519324961",
+   "18116986009851504",
+   "18131985616856182"
+  ],
+  "files": [
+   "stories/2026-11-21/luck-key-card-1.jpg",
+   "stories/2026-11-21/luck-key-card-2.jpg",
+   "stories/2026-11-21/luck-key-card-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-21 13:20",
+  "product_no": 6551,
+  "name": "24K 순금 크리스마스 2달러 0.3g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 75800,
+  "media_ids": [
+   "18386431180240245",
+   "18134191726627537",
+   "18141473050734457"
+  ],
+  "files": [
+   "stories/2026-11-21/xmas-2dollar-1.jpg",
+   "stories/2026-11-21/xmas-2dollar-2.jpg",
+   "stories/2026-11-21/xmas-2dollar-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-21 16:20",
+  "product_no": 6128,
+  "name": "24K 순금 펜던트 행운의 잉어 메달 3.75g",
+  "type": "jewelry",
+  "price": 764600,
+  "media_ids": [
+   "17920165938540548",
+   "18137597075508087",
+   "18115765121613851"
+  ],
+  "files": [
+   "stories/2026-11-21/lucky-carp-1.jpg",
+   "stories/2026-11-21/lucky-carp-2.jpg",
+   "stories/2026-11-21/lucky-carp-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-21 19:20",
+  "product_no": 4389,
+  "name": "24K 순금 부엉이 3.75g",
+  "type": "keepsake",
+  "price": 754500,
+  "media_ids": [
+   "18445306225180666",
+   "18498860704129091",
+   "17893049937687040"
+  ],
+  "files": [
+   "stories/2026-11-21/gold-owl-1.jpg",
+   "stories/2026-11-21/gold-owl-2.jpg",
+   "stories/2026-11-21/gold-owl-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-21 22:20",
+  "product_no": 4372,
+  "name": "24K 순금 럭키 세븐 잭팟 0.3g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 75800,
+  "media_ids": [
+   "18112629803338235",
+   "18060495053572092",
+   "18143888758618595"
+  ],
+  "files": [
+   "stories/2026-11-21/lucky-seven-1.jpg",
+   "stories/2026-11-21/lucky-seven-2.jpg",
+   "stories/2026-11-21/lucky-seven-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-22 10:20",
+  "product_no": 6659,
+  "name": "24K 순금 반지 복 두꺼비 3.75g",
+  "type": "jewelry",
+  "price": 764600,
+  "media_ids": [
+   "18109791302211314",
+   "17906560347604649",
+   "17893915983623614"
+  ],
+  "files": [
+   "stories/2026-11-22/toad-ring-1.jpg",
+   "stories/2026-11-22/toad-ring-2.jpg",
+   "stories/2026-11-22/toad-ring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-22 13:20",
+  "product_no": 4467,
+  "name": "24K 순금 토끼 3.75g",
+  "type": "keepsake",
+  "price": 703600,
+  "media_ids": [
+   "18215001352368191",
+   "18137369821748570",
+   "18121021088036866"
+  ],
+  "files": [
+   "stories/2026-11-22/gold-rabbit-1.jpg",
+   "stories/2026-11-22/gold-rabbit-2.jpg",
+   "stories/2026-11-22/gold-rabbit-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-22 16:20",
+  "product_no": 4380,
+  "name": "24K 순금 럭키 클로버 코인 0.3g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 75800,
+  "media_ids": [
+   "18101217311397596",
+   "17971764741079109",
+   "18045261887828672"
+  ],
+  "files": [
+   "stories/2026-11-22/lucky-clover-1.jpg",
+   "stories/2026-11-22/lucky-clover-2.jpg",
+   "stories/2026-11-22/lucky-clover-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-22 19:20",
+  "product_no": 6546,
+  "name": "24K 순금 목걸이 빛살 컷팅 부엉이 3.75g+18K 잠금장식",
+  "type": "jewelry",
+  "price": 878300,
+  "media_ids": [
+   "18441823171181156",
+   "18101650265426689",
+   "17980598457151121"
+  ],
+  "files": [
+   "stories/2026-11-22/owl-necklace-1.jpg",
+   "stories/2026-11-22/owl-necklace-2.jpg",
+   "stories/2026-11-22/owl-necklace-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-24 10:20",
+  "product_no": 4455,
+  "name": "24K 순금 원숭이 3.75g",
+  "type": "keepsake",
+  "price": 719800,
+  "media_ids": [
+   "18122023507768144",
+   "17885996952629622",
+   "18046325648832766"
+  ],
+  "files": [
+   "stories/2026-11-24/gold-monkey-1.jpg",
+   "stories/2026-11-24/gold-monkey-2.jpg",
+   "stories/2026-11-24/gold-monkey-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-24 13:20",
+  "product_no": 4379,
+  "name": "24K 순금 복주머니 코인 0.3g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 77800,
+  "media_ids": [
+   "18607280377071802",
+   "17957136927342812",
+   "17917613619556827"
+  ],
+  "files": [
+   "stories/2026-11-24/lucky-pouch-1.jpg",
+   "stories/2026-11-24/lucky-pouch-2.jpg",
+   "stories/2026-11-24/lucky-pouch-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-24 16:20",
+  "product_no": 6262,
+  "name": "24K 순금 펜던트 플라워 컷팅 거북이 메달 3.75g",
+  "type": "jewelry",
+  "price": 797900,
+  "media_ids": [
+   "18389089852232184",
+   "17964756926996951",
+   "18123985190073042"
+  ],
+  "files": [
+   "stories/2026-11-24/turtle-pendant-1.jpg",
+   "stories/2026-11-24/turtle-pendant-2.jpg",
+   "stories/2026-11-24/turtle-pendant-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-24 19:20",
+  "product_no": 4425,
+  "name": "24K 순금 뱀 3.75g",
+  "type": "keepsake",
+  "price": 722100,
+  "media_ids": [
+   "18652009255059166",
+   "17972295957215993",
+   "18234127369328077"
+  ],
+  "files": [
+   "stories/2026-11-24/gold-snake-1.jpg",
+   "stories/2026-11-24/gold-snake-2.jpg",
+   "stories/2026-11-24/gold-snake-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-24 22:20",
+  "product_no": 4382,
+  "name": "24K 순금 전통 연 0.3g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 77100,
+  "media_ids": [
+   "17923990386242645",
+   "18473156053142104",
+   "18135963106688245"
+  ],
+  "files": [
+   "stories/2026-11-24/flying-kite-1.jpg",
+   "stories/2026-11-24/flying-kite-2.jpg",
+   "stories/2026-11-24/flying-kite-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-25 10:20",
+  "product_no": 4990,
+  "name": "24K 순금 펜던트 통통 당근 토끼 메달 3.75g",
+  "type": "jewelry",
+  "price": 769300,
+  "media_ids": [
+   "18127415638934363",
+   "18117694634611824",
+   "17914919277574514"
+  ],
+  "files": [
+   "stories/2026-11-25/carrot-bunny-1.jpg",
+   "stories/2026-11-25/carrot-bunny-2.jpg",
+   "stories/2026-11-25/carrot-bunny-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-25 13:20",
+  "product_no": 4401,
+  "name": "24K 순금 닭 3.75g",
+  "type": "keepsake",
+  "price": 704800,
+  "media_ids": [
+   "18083461247726884",
+   "18350460706253499",
+   "18168624346486886"
+  ],
+  "files": [
+   "stories/2026-11-25/gold-rooster-1.jpg",
+   "stories/2026-11-25/gold-rooster-2.jpg",
+   "stories/2026-11-25/gold-rooster-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-25 16:20",
+  "product_no": 4375,
+  "name": "24K 순금 장미 코인 0.3g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 75900,
+  "media_ids": [
+   "18091542305292053",
+   "17905146399378265",
+   "18143752414678009"
+  ],
+  "files": [
+   "stories/2026-11-25/love-rose-1.jpg",
+   "stories/2026-11-25/love-rose-2.jpg",
+   "stories/2026-11-25/love-rose-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-25 19:20",
+  "product_no": 6088,
+  "name": "24K 순금 펜던트 뱀 메달 3.75g",
+  "type": "jewelry",
+  "price": 752700,
+  "media_ids": [
+   "17887050624529379",
+   "18134911495687639",
+   "17911821240575789"
+  ],
+  "files": [
+   "stories/2026-11-25/snake-pendant-1.jpg",
+   "stories/2026-11-25/snake-pendant-2.jpg",
+   "stories/2026-11-25/snake-pendant-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-25 22:20",
+  "product_no": 4395,
+  "name": "24K 순금 개 3.75g",
+  "type": "keepsake",
+  "price": 697800,
+  "media_ids": [
+   "18122895017099596",
+   "18127906138720761",
+   "18146665681609958"
+  ],
+  "files": [
+   "stories/2026-11-25/gold-dog-1.jpg",
+   "stories/2026-11-25/gold-dog-2.jpg",
+   "stories/2026-11-25/gold-dog-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-26 10:20",
+  "product_no": 4373,
+  "name": "24K 순금 골프공 코인 0.3g 카드 홀인원 나이스샷 굿샷 한귀보 미니골드바",
+  "type": "bar",
+  "price": 75400,
+  "media_ids": [
+   "17925576432454377",
+   "17915512233481594",
+   "18651345631000872"
+  ],
+  "files": [
+   "stories/2026-11-26/golf-ball-1.jpg",
+   "stories/2026-11-26/golf-ball-2.jpg",
+   "stories/2026-11-26/golf-ball-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-26 13:20",
+  "product_no": 6689,
+  "name": "24K 순금 목걸이 쿠션 다이아 큐빅 3.75g+18K 잠금장식",
+  "type": "jewelry",
+  "price": 890800,
+  "media_ids": [
+   "18040287842896033",
+   "18380859961242018",
+   "18117907703155701"
+  ],
+  "files": [
+   "stories/2026-11-26/cushion-necklace-1.jpg",
+   "stories/2026-11-26/cushion-necklace-2.jpg",
+   "stories/2026-11-26/cushion-necklace-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-26 16:20",
+  "product_no": 4419,
+  "name": "24K 순금 말 3.75g",
+  "type": "keepsake",
+  "price": 714000,
+  "media_ids": [
+   "17891073318485415",
+   "18015728720985968",
+   "18232725109332873"
+  ],
+  "files": [
+   "stories/2026-11-26/horse-375-1.jpg",
+   "stories/2026-11-26/horse-375-2.jpg",
+   "stories/2026-11-26/horse-375-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-26 19:16",
+  "product_no": 4377,
+  "name": "24K 순금 비트코인 0.3g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 76100,
+  "media_ids": [
+   "18084167783737772",
+   "17965378671000209",
+   "17920504740499493"
+  ],
+  "files": [
+   "stories/2026-11-26/bitcoin-card-1.jpg",
+   "stories/2026-11-26/bitcoin-card-2.jpg",
+   "stories/2026-11-26/bitcoin-card-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-26 22:18",
+  "product_no": 6263,
+  "name": "24K 순금 목걸이 쁘띠 컷팅 하트 3.75g+18K 잠금장식",
+  "type": "jewelry",
+  "price": 878700,
+  "media_ids": [
+   "18359335855173121",
+   "17965154856250846",
+   "18654114157005892"
+  ],
+  "files": [
+   "stories/2026-11-26/heart-necklace-1.jpg",
+   "stories/2026-11-26/heart-necklace-2.jpg",
+   "stories/2026-11-26/heart-necklace-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-27 10:20",
+  "product_no": 4407,
+  "name": "24K 순금 돼지 3.75g",
+  "type": "keepsake",
+  "price": 704800,
+  "media_ids": [
+   "17997956610115770",
+   "18652625194013843",
+   "18135425539834826"
+  ],
+  "files": [
+   "stories/2026-11-27/pig-375-1.jpg",
+   "stories/2026-11-27/pig-375-2.jpg",
+   "stories/2026-11-27/pig-375-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-27 13:18",
+  "product_no": 4371,
+  "name": "24K 순금 행운의 2달러 0.3g 카드 한귀보 미니골드바",
+  "type": "bar",
+  "price": 77000,
+  "media_ids": [
+   "17887933242627781",
+   "17900478426411768",
+   "18122072984100034"
+  ],
+  "files": [
+   "stories/2026-11-27/two-dollar-card-1.jpg",
+   "stories/2026-11-27/two-dollar-card-2.jpg",
+   "stories/2026-11-27/two-dollar-card-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-27 16:22",
+  "product_no": 6091,
+  "name": "24K 순금 펜던트 플라워 컷팅 십자가 메달 3.75g",
+  "type": "jewelry",
+  "price": 800300,
+  "media_ids": [
+   "18151150054563906",
+   "18133606549842518",
+   "17995054488117464"
+  ],
+  "files": [
+   "stories/2026-11-27/cross-pendant-1.jpg",
+   "stories/2026-11-27/cross-pendant-2.jpg",
+   "stories/2026-11-27/cross-pendant-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-27 19:20",
+  "product_no": 4413,
+  "name": "24K 순금 두꺼비 3.75g",
+  "type": "keepsake",
+  "price": 722100,
+  "media_ids": [
+   "17928998817440211",
+   "18094487954298467",
+   "18113020357899533"
+  ],
+  "files": [
+   "stories/2026-11-27/toad-375-1.jpg",
+   "stories/2026-11-27/toad-375-2.jpg",
+   "stories/2026-11-27/toad-375-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-27 22:22",
+  "product_no": 4368,
+  "name": "24K 순금 카드 행운의 열쇠 0.5g",
+  "type": "bar",
+  "price": 121500,
+  "media_ids": [
+   "18121146724797361",
+   "17896089177617273",
+   "18360506437267369"
+  ],
+  "files": [
+   "stories/2026-11-27/golden-key-card-1.jpg",
+   "stories/2026-11-27/golden-key-card-2.jpg",
+   "stories/2026-11-27/golden-key-card-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-28 10:22",
+  "product_no": 6261,
+  "name": "24K 순금 반지 빛살 컷팅 클로버 3.75g",
+  "type": "jewelry",
+  "price": 789600,
+  "media_ids": [
+   "17957784600315063",
+   "18088429400329914",
+   "18061613462799030"
+  ],
+  "files": [
+   "stories/2026-11-28/clover-ring-1.jpg",
+   "stories/2026-11-28/clover-ring-2.jpg",
+   "stories/2026-11-28/clover-ring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-28 13:18",
+  "product_no": 4449,
+  "name": "24K 순금 용 3.75g",
+  "type": "keepsake",
+  "price": 724400,
+  "media_ids": [
+   "17918369976513988",
+   "18660019879040736",
+   "18054995342643891"
+  ],
+  "files": [
+   "stories/2026-11-28/dragon-375-1.jpg",
+   "stories/2026-11-28/dragon-375-2.jpg",
+   "stories/2026-11-28/dragon-375-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-28 16:16",
+  "product_no": 4370,
+  "name": "24K 순금 백억 수표 0.3g 카드",
+  "type": "bar",
+  "price": 77300,
+  "media_ids": [
+   "18024167690959814",
+   "18135466399815316",
+   "18421709494085801"
+  ],
+  "files": [
+   "stories/2026-11-28/billion-card-03-1.jpg",
+   "stories/2026-11-28/billion-card-03-2.jpg",
+   "stories/2026-11-28/billion-card-03-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-28 19:16",
+  "product_no": 6264,
+  "name": "24K 순금 쁘띠 컷팅 하트 로프 반지 3.75g",
+  "type": "jewelry",
+  "price": 787200,
+  "media_ids": [
+   "18004144178810653",
+   "18119045252128387",
+   "18418068457088587"
+  ],
+  "files": [
+   "stories/2026-11-28/heart-rope-ring-1.jpg",
+   "stories/2026-11-28/heart-rope-ring-2.jpg",
+   "stories/2026-11-28/heart-rope-ring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-28 22:17",
+  "product_no": 4473,
+  "name": "24K 순금 호랑이 3.75g",
+  "type": "keepsake",
+  "price": 724400,
+  "media_ids": [
+   "17972347238973679",
+   "18144203854615929",
+   "18135727217492984"
+  ],
+  "files": [
+   "stories/2026-11-28/tiger-375-1.jpg",
+   "stories/2026-11-28/tiger-375-2.jpg",
+   "stories/2026-11-28/tiger-375-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-29 10:16",
+  "product_no": 6582,
+  "name": "24K 순금 한국 우표 3.75g 카드",
+  "type": "bar",
+  "price": 726700,
+  "media_ids": [
+   "18458999092135821",
+   "17958899607334779",
+   "17969764748980653"
+  ],
+  "files": [
+   "stories/2026-11-29/korea-stamp-375-1.jpg",
+   "stories/2026-11-29/korea-stamp-375-2.jpg",
+   "stories/2026-11-29/korea-stamp-375-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-29 13:17",
+  "product_no": 6090,
+  "name": "24K 순금 플라워 컷팅 만자 펜던트 3.75g",
+  "type": "jewelry",
+  "price": 800300,
+  "media_ids": [
+   "18124912355067717",
+   "18151824199599972",
+   "17905853337374435"
+  ],
+  "files": [
+   "stories/2026-11-29/manja-pendant-1.jpg",
+   "stories/2026-11-29/manja-pendant-2.jpg",
+   "stories/2026-11-29/manja-pendant-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-29 16:16",
+  "product_no": 4479,
+  "name": "24K 순금 골프공 홀인원 3.75g",
+  "type": "keepsake",
+  "price": 729000,
+  "media_ids": [
+   "18111580229265166",
+   "18137978074673400",
+   "18136442120504332"
+  ],
+  "files": [
+   "stories/2026-11-29/golfball-375-1.jpg",
+   "stories/2026-11-29/golfball-375-2.jpg",
+   "stories/2026-11-29/golfball-375-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-29 19:17",
+  "product_no": 6709,
+  "name": "24K 순금 행운의 2달러 0.1g 카드",
+  "type": "bar",
+  "price": 42400,
+  "media_ids": [
+   "17900359257414627",
+   "18084977708428426",
+   "18074195351685540"
+  ],
+  "files": [
+   "stories/2026-11-29/twodollar-01-1.jpg",
+   "stories/2026-11-29/twodollar-01-2.jpg",
+   "stories/2026-11-29/twodollar-01-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-29 22:17",
+  "product_no": 6267,
+  "name": "24K 순금 로프 링 체인 팔찌 3.75g",
+  "type": "jewelry",
+  "price": 886700,
+  "media_ids": [
+   "18052384124838545",
+   "17877613317649852",
+   "17960933769290776"
+  ],
+  "files": [
+   "stories/2026-11-29/rope-ring-bracelet-1.jpg",
+   "stories/2026-11-29/rope-ring-bracelet-2.jpg",
+   "stories/2026-11-29/rope-ring-bracelet-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-11-30 10:17",
+  "product_no": 4431,
+  "name": "24K 순금 소 3.75g",
+  "type": "keepsake",
+  "price": 723300,
+  "media_ids": [
+   "17867338770694333",
+   "17929002498442715",
+   "18091991600708074"
+  ],
+  "files": [
+   "stories/2026-11-30/ox-375-1.jpg",
+   "stories/2026-11-30/ox-375-2.jpg",
+   "stories/2026-11-30/ox-375-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-01 10:18",
+  "product_no": 6585,
+  "name": "24K 순금 클로버 우표 3.75g 카드",
+  "type": "bar",
+  "price": 722100,
+  "media_ids": [
+   "18117922127144166",
+   "18150680953499089",
+   "18063869510799966"
+  ],
+  "files": [
+   "stories/2026-12-01/clover-stamp-card-1.jpg",
+   "stories/2026-12-01/clover-stamp-card-2.jpg",
+   "stories/2026-12-01/clover-stamp-card-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-01 13:16",
+  "product_no": 6266,
+  "name": "24K 순금 반지 쁘띠 컷팅 나비 볼 3.75g",
+  "type": "jewelry",
+  "price": 770500,
+  "media_ids": [
+   "18031557947696252",
+   "17994853055859764",
+   "18173062108484006"
+  ],
+  "files": [
+   "stories/2026-12-01/butterfly-ball-ring-1.jpg",
+   "stories/2026-12-01/butterfly-ball-ring-2.jpg",
+   "stories/2026-12-01/butterfly-ball-ring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-01 16:16",
+  "product_no": 4443,
+  "name": "24K 순금 양 3.75g",
+  "type": "keepsake",
+  "price": 711700,
+  "media_ids": [
+   "18397925863163694",
+   "18078264521780580",
+   "17931906180183908"
+  ],
+  "files": [
+   "stories/2026-12-01/gold-sheep-1.jpg",
+   "stories/2026-12-01/gold-sheep-2.jpg",
+   "stories/2026-12-01/gold-sheep-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-01 19:17",
+  "product_no": 6588,
+  "name": "24K 순금 아기 우표 3.75g 카드",
+  "type": "bar",
+  "price": 716300,
+  "media_ids": [
+   "17924119545240114",
+   "18111736841190404",
+   "17961397044334590"
+  ],
+  "files": [
+   "stories/2026-12-01/baby-stamp-card-1.jpg",
+   "stories/2026-12-01/baby-stamp-card-2.jpg",
+   "stories/2026-12-01/baby-stamp-card-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-01 22:19",
+  "product_no": 6092,
+  "name": "24K 순금 펜던트 컷팅 하트 메달 3.75g",
+  "type": "jewelry",
+  "price": 789600,
+  "media_ids": [
+   "18124344040998818",
+   "18101037353114775",
+   "18119854742594459"
+  ],
+  "files": [
+   "stories/2026-12-01/cutting-heart-pendant-1.jpg",
+   "stories/2026-12-01/cutting-heart-pendant-2.jpg",
+   "stories/2026-12-01/cutting-heart-pendant-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-02 10:17",
+  "product_no": 4461,
+  "name": "24K 순금 쥐 3.75g",
+  "type": "keepsake",
+  "price": 702400,
+  "media_ids": [
+   "18083508617725416",
+   "18081314489749214",
+   "17994139038095884"
+  ],
+  "files": [
+   "stories/2026-12-02/gold-mouse-1.jpg",
+   "stories/2026-12-02/gold-mouse-2.jpg",
+   "stories/2026-12-02/gold-mouse-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-02 13:16",
+  "product_no": 4365,
+  "name": "24K 순금 카네이션 카드 3.75g",
+  "type": "bar",
+  "price": 709400,
+  "media_ids": [
+   "18026601890942189",
+   "18185624572433609",
+   "18364031356216369"
+  ],
+  "files": [
+   "stories/2026-12-02/carnation-card-1.jpg",
+   "stories/2026-12-02/carnation-card-2.jpg",
+   "stories/2026-12-02/carnation-card-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-02 16:16",
+  "product_no": 6594,
+  "name": "24K 순금 팔찌 더블 클립 라인 3.75g",
+  "type": "jewelry",
+  "price": 887800,
+  "media_ids": [
+   "18144772489627641",
+   "18124987244515741",
+   "18150286927598079"
+  ],
+  "files": [
+   "stories/2026-12-02/double-clip-bracelet-1.jpg",
+   "stories/2026-12-02/double-clip-bracelet-2.jpg",
+   "stories/2026-12-02/double-clip-bracelet-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-02 19:18",
+  "product_no": 6712,
+  "name": "24K 순금 돌반지 포니 말 3.75g",
+  "type": "keepsake",
+  "price": 718600,
+  "media_ids": [
+   "18665179090015495",
+   "18202370029384913",
+   "17970926262236275"
+  ],
+  "files": [
+   "stories/2026-12-02/pony-baby-ring-1.jpg",
+   "stories/2026-12-02/pony-baby-ring-2.jpg",
+   "stories/2026-12-02/pony-baby-ring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-02 22:17",
+  "product_no": 4374,
+  "name": "24K 순금 꽃다발 0.3g 한귀보 미니골드바",
+  "type": "bar",
+  "price": 79300,
+  "media_ids": [
+   "18141287599637562",
+   "18127100828285499",
+   "18136501885668370"
+  ],
+  "files": [
+   "stories/2026-12-02/bouquet-minibar-1.jpg",
+   "stories/2026-12-02/bouquet-minibar-2.jpg",
+   "stories/2026-12-02/bouquet-minibar-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-03 10:19",
+  "product_no": 4360,
+  "name": "24K 순금 뱃지 카네이션 브로치 3.75g",
+  "type": "keepsake",
+  "price": 771700,
+  "media_ids": [
+   "18103948910548771",
+   "17969724696255198",
+   "17915213199577564"
+  ],
+  "files": [
+   "stories/2026-12-03/carnation-brooch-1.jpg",
+   "stories/2026-12-03/carnation-brooch-2.jpg",
+   "stories/2026-12-03/carnation-brooch-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-03 13:19",
+  "product_no": 6599,
+  "name": "24K 순금 목걸이 펀칭 리본 7.5g+18K 잠금장식",
+  "type": "jewelry",
+  "price": 1612200,
+  "media_ids": [
+   "17916852339602840",
+   "18144939553625449",
+   "18119200862332573"
+  ],
+  "files": [
+   "stories/2026-12-03/ribbon-necklace-1.jpg",
+   "stories/2026-12-03/ribbon-necklace-2.jpg",
+   "stories/2026-12-03/ribbon-necklace-3.jpg"
+  ],
+  "note": "1장 첫 시도 'media not found' 오류 후 재시도 게시"
+ },
+ {
+  "kst": "2026-12-03 16:19",
+  "product_no": 4383,
+  "name": "24K 순금 케이크 0.2g 한귀보 미니골드바",
+  "type": "bar",
+  "price": 61700,
+  "media_ids": [
+   "18477950248142852",
+   "18233154514333327",
+   "18121324706327521"
+  ],
+  "files": [
+   "stories/2026-12-03/cake-minibar-1.jpg",
+   "stories/2026-12-03/cake-minibar-2.jpg",
+   "stories/2026-12-03/cake-minibar-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-03 19:19",
+  "product_no": 4361,
+  "name": "24K 순금 만수무강 효자손 3.75g",
+  "type": "keepsake",
+  "price": 714000,
+  "media_ids": [
+   "18444762598198082",
+   "18142563046639928",
+   "17948555544370171"
+  ],
+  "files": [
+   "stories/2026-12-03/back-scratcher-1.jpg",
+   "stories/2026-12-03/back-scratcher-2.jpg",
+   "stories/2026-12-03/back-scratcher-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-03 22:19",
+  "product_no": 6593,
+  "name": "24K 순금 데일리 반돈 반지 7종 1.875g",
+  "type": "jewelry",
+  "price": 406000,
+  "media_ids": [
+   "18182705452450591",
+   "18040409678892873",
+   "18117695891164559"
+  ],
+  "files": [
+   "stories/2026-12-03/daily-ring-1.jpg",
+   "stories/2026-12-03/daily-ring-2.jpg",
+   "stories/2026-12-03/daily-ring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-04 10:20",
+  "product_no": 6423,
+  "name": "[LS-MnM] 24K 포나인 골드바 1000g 1Kg",
+  "type": "bar",
+  "price": 183829900,
+  "media_ids": [
+   "17915128167309648",
+   "18122148776087101",
+   "18194433613415319"
+  ],
+  "files": [
+   "stories/2026-12-04/ls-1kg-bar-1.jpg",
+   "stories/2026-12-04/ls-1kg-bar-2.jpg",
+   "stories/2026-12-04/ls-1kg-bar-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-04 13:20",
+  "product_no": 6087,
+  "name": "24K 순금 펜던트 망사 팔각별 메달 3.75g",
+  "type": "jewelry",
+  "price": 799100,
+  "media_ids": [
+   "18115699178074854",
+   "18083869139383721",
+   "17922604308544299"
+  ],
+  "files": [
+   "stories/2026-12-04/octagram-pendant-1.jpg",
+   "stories/2026-12-04/octagram-pendant-2.jpg",
+   "stories/2026-12-04/octagram-pendant-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-04 16:20",
+  "product_no": 6708,
+  "name": "24K 순금 아크릴 액자 꽃다발 0.3g (감사와 사랑)",
+  "type": "keepsake",
+  "price": 120500,
+  "media_ids": [
+   "17867373312696361",
+   "18069946925649135",
+   "17978892305943160"
+  ],
+  "files": [
+   "stories/2026-12-04/bouquet-frame-1.jpg",
+   "stories/2026-12-04/bouquet-frame-2.jpg",
+   "stories/2026-12-04/bouquet-frame-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-04 19:20",
+  "product_no": 6705,
+  "name": "24K 순금 팔찌 쿠션 다이아 큐빅 3.75g+18K 잠금장식",
+  "type": "jewelry",
+  "price": 896200,
+  "media_ids": [
+   "18652386760025747",
+   "18023247197991345",
+   "18116887313462533"
+  ],
+  "files": [
+   "stories/2026-12-04/cubic-bracelet-1.jpg",
+   "stories/2026-12-04/cubic-bracelet-2.jpg",
+   "stories/2026-12-04/cubic-bracelet-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-04 22:20",
+  "product_no": 4590,
+  "name": "24K 순금 돌반지 거북이 컷팅 3.75g",
+  "type": "keepsake",
+  "price": 711700,
+  "media_ids": [
+   "18116617757129557",
+   "18087428891381529",
+   "18138335932666306"
+  ],
+  "files": [
+   "stories/2026-12-04/turtle-babyring-1.jpg",
+   "stories/2026-12-04/turtle-babyring-2.jpg",
+   "stories/2026-12-04/turtle-babyring-3.jpg"
+  ]
+ },
+ {
+  "kst": "2026-12-05 10:17",
+  "product_no": 6442,
+  "name": "24K 순금 빅코인 2종 1g",
+  "type": "keepsake",
+  "price": 248200,
+  "media_ids": [
+   "17917630668490800",
+   "17983029305922060",
+   "18149620858598552"
+  ],
+  "files": [
+   "stories/2026-12-05/big-coin-6442-1.jpg",
+   "stories/2026-12-05/big-coin-6442-2.jpg",
+   "stories/2026-12-05/big-coin-6442-3.jpg"
+  ]
+ }
 ]
