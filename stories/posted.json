@@ -1974,5 +1974,22 @@
       "stories/2026-12-11/emerald-flower-6735-2.jpg",
       "stories/2026-12-11/emerald-flower-6735-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-11 19:00",
+    "product_no": 6744,
+    "name": "24K 순금 카네이션 송이 0.5g",
+    "type": "keepsake",
+    "price": 129200,
+    "media_ids": [
+      "17925786813462899",
+      "17917626114490148",
+      "18059871719805478"
+    ],
+    "files": [
+      "stories/2026-12-11/gold-carnation-6744-1.jpg",
+      "stories/2026-12-11/gold-carnation-6744-2.jpg",
+      "stories/2026-12-11/gold-carnation-6744-3.jpg"
+    ]
   }
 ]
