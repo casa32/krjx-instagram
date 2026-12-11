@@ -1940,5 +1940,22 @@
       "stories/2026-12-11/milkyway-necklace-6719-2.jpg",
       "stories/2026-12-11/milkyway-necklace-6719-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-11 13:00",
+    "product_no": 6707,
+    "name": "24K 순금 아크릴 액자 케이크 0.2g (꿈과 희망)",
+    "type": "keepsake",
+    "price": 102100,
+    "media_ids": [
+      "17980007082189856",
+      "18111570020341308",
+      "18121360679004473"
+    ],
+    "files": [
+      "stories/2026-12-11/cake-frame-6707-1.jpg",
+      "stories/2026-12-11/cake-frame-6707-2.jpg",
+      "stories/2026-12-11/cake-frame-6707-3.jpg"
+    ]
   }
 ]
