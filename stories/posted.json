@@ -1991,5 +1991,22 @@
       "stories/2026-12-11/gold-carnation-6744-2.jpg",
       "stories/2026-12-11/gold-carnation-6744-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-11 22:00",
+    "product_no": 6738,
+    "name": "24K 순금 반지 글리터 웨이브 라인 3.75g",
+    "type": "jewelry",
+    "price": 765800,
+    "media_ids": [
+      "18158132266554528",
+      "17942474898125055",
+      "18101117768688836"
+    ],
+    "files": [
+      "stories/2026-12-11/wave-ring-6738-1.jpg",
+      "stories/2026-12-11/wave-ring-6738-2.jpg",
+      "stories/2026-12-11/wave-ring-6738-3.jpg"
+    ]
   }
 ]
