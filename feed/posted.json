@@ -430,5 +430,26 @@
     ],
     "local_tag": "#종로주얼리",
     "caption_format": "v2-meaning-first"
+  },
+  {
+    "kst": "2026-12-11 19:50",
+    "product_no": 6735,
+    "name": "24K 순금 펜던트 에메랄드 큐빅 플라워 메달 3.75g",
+    "media_id": null,
+    "note": "게시 호출 타임아웃, Windsor 작업 기록에서 10:50:47Z 성공 확인(media id 미수신)",
+    "files": [
+      "feed/2026-12-11-jewelry/01.jpg",
+      "feed/2026-12-11-jewelry/02.jpg",
+      "feed/2026-12-11-jewelry/03.jpg"
+    ],
+    "hashtags": [
+      "#플라워펜던트",
+      "#순금펜던트",
+      "#24k주얼리",
+      "#종로귀금속",
+      "#한국귀금속보석거래소"
+    ],
+    "local_tag": "#종로귀금속",
+    "caption_format": "v2-meaning-first"
   }
 ]
