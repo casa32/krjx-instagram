@@ -2059,5 +2059,22 @@
       "stories/2026-12-12/pixiu-bracelet-6782-2.jpg",
       "stories/2026-12-12/pixiu-bracelet-6782-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-12 19:00",
+    "product_no": 6748,
+    "name": "24K 순금 목걸이 생명의 나무 공작석 3.75g",
+    "type": "jewelry",
+    "price": 914100,
+    "media_ids": [
+      "18041827370892941",
+      "18107860004392255",
+      "18658746118020095"
+    ],
+    "files": [
+      "stories/2026-12-12/tree-malachite-6748-1.jpg",
+      "stories/2026-12-12/tree-malachite-6748-2.jpg",
+      "stories/2026-12-12/tree-malachite-6748-3.jpg"
+    ]
   }
 ]
