@@ -2025,5 +2025,22 @@
       "stories/2026-12-12/gold-key-6759-2.jpg",
       "stories/2026-12-12/gold-key-6759-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-12 13:00",
+    "product_no": 6751,
+    "name": "24K 순금 펜던트 자개 물고기 메달 3.75g",
+    "type": "jewelry",
+    "price": 787200,
+    "media_ids": [
+      "18157697371526527",
+      "17932007967435447",
+      "18104413766650682"
+    ],
+    "files": [
+      "stories/2026-12-12/pearl-fish-6751-1.jpg",
+      "stories/2026-12-12/pearl-fish-6751-2.jpg",
+      "stories/2026-12-12/pearl-fish-6751-3.jpg"
+    ]
   }
 ]
