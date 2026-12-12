@@ -2008,5 +2008,22 @@
       "stories/2026-12-11/wave-ring-6738-2.jpg",
       "stories/2026-12-11/wave-ring-6738-3.jpg"
     ]
+  },
+  {
+    "kst": "2026-12-12 10:00",
+    "product_no": 6759,
+    "name": "24K 순금 빅황금열쇠 1g",
+    "type": "keepsake",
+    "price": 240300,
+    "media_ids": [
+      "18385241737241776",
+      "18119374460026616",
+      "18098858435668788"
+    ],
+    "files": [
+      "stories/2026-12-12/gold-key-6759-1.jpg",
+      "stories/2026-12-12/gold-key-6759-2.jpg",
+      "stories/2026-12-12/gold-key-6759-3.jpg"
+    ]
   }
 ]
